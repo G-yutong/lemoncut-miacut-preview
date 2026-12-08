@@ -3,50 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LemonCut · Mia Cut preview</title>
-<link rel="icon" type="image/svg+xml" href="./pollo/assets/lemoncut-mark.svg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Fraunces:ital,opsz,wght@1,9..144,400&family=Libre+Franklin:wght@400;600&family=Martian+Mono:wght@400&display=swap" rel="stylesheet">
-<style>
-  :root { --ground:#09090A; --cream:#F4EDE0; --cream2:#DDD5C6; --taupe:#B4AA98; --ink:#160903; --orange:#FF5B1F; }
-  * { box-sizing: border-box; }
-  body { margin: 0; min-height: 100vh; background: radial-gradient(80% 50% at 50% -10%, rgba(255,91,31,.18), transparent 60%), var(--ground); color: var(--cream); font: 16px/1.55 "Libre Franklin", system-ui, sans-serif; }
-  main { max-width: 980px; margin: 0 auto; padding: 72px 24px 56px; }
-  .tag { font: 12px "Martian Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--taupe); }
-  h1 { margin: 14px 0 10px; font: 400 clamp(56px, 9vw, 104px)/.92 "League Gothic", Impact, sans-serif; text-transform: uppercase; }
-  h1 em { font: italic 400 .62em "Fraunces", Georgia, serif; text-transform: none; color: var(--orange); }
-  .lede { max-width: 620px; color: var(--cream2); margin: 0 0 40px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
-  .card { background: #121214; border-radius: 6px; padding: 26px; box-shadow: inset 0 0 0 1px rgba(244,237,224,.1); }
-  .card h2 { margin: 0 0 6px; font: 400 40px/1 "League Gothic", Impact, sans-serif; text-transform: uppercase; }
-  .card.main { grid-column: 1 / -1; box-shadow: inset 0 0 0 1px rgba(255,91,31,.5); }
-  .card p { margin: 0 0 22px; color: var(--taupe); font-size: 14.5px; }
-  .row { display: flex; gap: 10px; flex-wrap: wrap; }
-  a.btn { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 4px; text-decoration: none; font: 12.5px "Martian Mono", monospace; letter-spacing: .08em; text-transform: uppercase; }
-  a.dark { background: var(--orange); color: var(--ink); }
-  a.light { background: var(--cream); color: var(--ink); }
-  a.btn:hover { filter: brightness(1.08); }
-  .note { margin-top: 36px; font-size: 13.5px; color: var(--taupe); max-width: 700px; }
-</style>
+<title>LemonCut</title>
+<meta http-equiv="refresh" content="0; url=./pollo/">
+<script>location.replace("./pollo/" + location.search + location.hash);</script>
+<style>body{margin:0;background:#09090A}</style>
 </head>
-<body>
-<main>
-  <div class="tag">LemonCut · Mia Cut · English</div>
-  <h1>Write a line, get a video, <em>chat until it's right</em></h1>
-  <p class="lede">Two takes on the LemonCut workspace. Version A comes in black and white, in English and Chinese.</p>
-  <div class="grid">
-    <section class="card main">
-      <h2>Version A · Pollo layout</h2>
-      <p>Studio layout: home composer, style library, Skill packs, presenters, asset library and the chat-to-edit project view. Black is the Mia Cut look, white is the Voltline look. Switch language and theme any time with the switch at the bottom right.</p>
-      <div class="row"><a class="btn dark" href="./pollo/?theme=dark&amp;lang=en">Black · EN</a><a class="btn dark" href="./pollo/?theme=dark&amp;lang=zh">Black · 中文</a><a class="btn light" href="./pollo/?theme=light&amp;lang=en">White · EN</a><a class="btn light" href="./pollo/?theme=light&amp;lang=zh">White · 中文</a></div>
-    </section>
-    <section class="card">
-      <h2>Version B · Renoise layout</h2>
-      <p>Agent layout: one-line composer, template detail, new-video panel and a canvas where every version sits side by side.</p>
-      <div class="row"><a class="btn dark" href="./renoise/?theme=dark">Open · Dark</a><a class="btn light" href="./renoise/?theme=light">Open · Light</a></div>
-    </section>
-  </div>
-  <p class="note">Static preview: the projects, templates and assets are a snapshot. Making or editing a video needs the LemonCut service, so those buttons show a notice here.</p>
-</main>
-</body>
+<body></body>
 </html>

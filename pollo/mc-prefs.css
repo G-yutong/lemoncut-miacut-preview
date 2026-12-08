@@ -30,3 +30,6 @@ html[lang="en"] #mc-switch .t-black::before { content: "☾ Black"; }
 
 /* English: the three sidebar-footer labels must fit their small columns (both themes) */
 html[lang="en"] .utility-links a { font-size: 11px; text-transform: none; letter-spacing: 0; }
+
+/* Prompt chips: centred when they fit; when the (longer English) row overflows, start at the left so the first chip is reachable */
+.shorts { justify-content: safe center; }
