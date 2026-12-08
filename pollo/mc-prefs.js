@@ -1,5 +1,5 @@
 /* Theme + language for the Pollo build (2026-12-08).
-   Black = Mia Cut, white = Voltline. Chinese = the page as written; English = i18n-en.js display layer.
+   Black = Mia Cut; white = the same Mia Cut design in the Voltline colours (miacut-light.css). Chinese = the page as written; English = i18n-en.js display layer.
    Choices live in localStorage (mc-theme: dark|light, mc-lang: en|zh); ?theme= and ?lang= set them too.
    Loaded synchronously in <head> at the stylesheet position, so it writes the right stylesheets before first paint. */
 (function () {
@@ -16,8 +16,9 @@
   window.MC_THEME = theme; window.MC_THEME_PREF = themePref; window.MC_LANG = lang;
   d.lang = lang === "zh" ? "zh-CN" : "en";
   d.classList.add(theme === "light" ? "theme-white" : "theme-black");
+  if (theme === "light") d.classList.add("mc-light");
   var css = theme === "light"
-    ? ["voltline-colors.css", "voltline.css"]
+    ? ["miacut-colors.css", "miacut-colors-light.css", "miacut.css", "miacut-signature.css", "miacut-light.css"]
     : ["miacut-colors.css", "miacut.css", "miacut-signature.css"];
   var html = '<meta name="color-scheme" content="' + (theme === "light" ? "light" : "dark") + '">';
   css.forEach(function (f) { html += '<link rel="stylesheet" href="./' + f + '">'; });
