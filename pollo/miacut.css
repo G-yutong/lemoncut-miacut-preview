@@ -1,0 +1,149 @@
+/* Mia Cut hand-tuned layer for the Pollo replica (design-system/miacut/DESIGN.md). Style only:
+   no layout, size, text or interaction changes. Loaded after miacut-colors.css (generated colour mapping).
+   Near-black ground, cream text and hairlines, one orange signal; League Gothic display, Martian Mono labels,
+   sharp 3–6px corners on cards and buttons, pills only for chips. */
+@import url("./assets/fonts/miacut/miacut-fonts.css");
+
+:root {
+  color-scheme: dark;
+  --mc-ground: #09090A; --mc-panel: #111113; --mc-card: #171614; --mc-raise: #1F1D1A; --mc-press: #2A2724;
+  --mc-cream: #F4EDE0; --mc-cream-2: #DDD5C6; --mc-taupe: #B4AA98; --mc-faint: #8C8577; --mc-ink: #160903;
+  --mc-orange: #FF5B1F; --mc-orange-hover: #FF6A33; --mc-orange-press: #E04A12;
+  --mc-line: rgba(244,237,224,.15); --mc-line-2: rgba(244,237,224,.30);
+  --mc-glow: 0 16px 38px -14px rgba(255,91,31,.75);
+  --mc-ring: 0 0 0 2px var(--mc-ground), 0 0 0 4px var(--mc-cream);
+  --mc-sh: 0 24px 60px -20px rgba(0,0,0,.8);
+  --font: "Libre Franklin", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --mc-display: "League Gothic", "PingFang SC", "Microsoft YaHei", Impact, sans-serif;
+  --mc-mono: "Martian Mono", "SF Mono", Menlo, "PingFang SC", monospace;
+  --mc-serif: "Fraunces", Georgia, serif;
+}
+html, body { background: var(--mc-ground); color: var(--mc-cream); }
+body { -webkit-font-smoothing: antialiased; font-family: var(--font); }
+::selection { background: var(--mc-orange); color: var(--mc-ink); }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2px solid var(--mc-cream); outline-offset: 2px; box-shadow: none; }
+
+/* Type: League Gothic display (Latin glyphs; CJK falls back), mono labels */
+h1, h2, h3, .strip-title, .menu-title, .pricing-head, .dialog-head h2 { font-family: var(--mc-display); text-transform: uppercase; font-synthesis: none; }
+.credit, .pricing-cost, .pricing-credits, .file-badge, .side-heading, .side-link em, .top-chip, .dr-sample-label, .replica-date { font-family: var(--mc-mono); font-variant-numeric: tabular-nums; }
+.side-heading { text-transform: uppercase; color: var(--mc-taupe); }
+
+/* Brand mark: keep the lemon half, the ink half and the word turn cream on the dark ground */
+.wordmark svg path[fill="#0B1015"], .compact-logo svg path[fill="#0B1015"] { fill: var(--mc-cream); }
+.wordmark svg path[stroke="#0B1015"], .compact-logo svg path[stroke="#0B1015"] { stroke: var(--mc-ground); }
+.wordmark svg text { fill: var(--mc-cream); }
+.wordmark { color: var(--mc-cream); }
+
+/* Accent used as text: orange on the dark ground */
+.side-link[aria-current="page"] svg, .strip-title b, .categorised h2 b, .menu-row span:last-child, #popover .model-choice-check { color: var(--mc-orange); }
+
+/* Top campaign bar (Mia: black strip, orange live dot + orange caps) */
+#banner { background: #000; color: var(--mc-cream); border-bottom: 1px solid var(--mc-line); }
+#banner .banner-body, #banner .banner-body * { color: var(--mc-cream-2); }
+#banner .banner-body strong { color: var(--mc-orange); font-family: var(--mc-serif); font-style: italic; font-weight: 500; }
+#banner .banner-clock { color: var(--mc-orange); background: rgba(255,91,31,.12); }
+#banner .banner-body .unlock { color: var(--mc-ink); background: var(--mc-orange); border-radius: 4px; box-shadow: var(--mc-glow); font-family: var(--mc-mono); text-transform: uppercase; }
+#banner .banner-dismiss, #banner .banner-dismiss * { color: var(--mc-cream-2); }
+#banner .ic:hover { background: rgba(244,237,224,.08); }
+
+/* Sidebar: panel with a hairline, square-ish items */
+#sidebar { border-radius: 6px; background: var(--mc-panel); border-color: var(--mc-line); box-shadow: none; }
+.side-link { border-radius: 4px; color: var(--mc-cream-2); }
+.side-link:hover { background-color: rgba(244,237,224,.06); color: var(--mc-cream); }
+.side-link[aria-current="page"] { background: rgba(244,237,224,.08); color: var(--mc-cream); box-shadow: inset 2px 0 0 var(--mc-orange); }
+.side-link em { background: transparent; color: var(--mc-orange); border: 1px solid var(--mc-line-2); border-radius: 999px; }
+.utility-links, .utility-links a { color: var(--mc-cream-2); }
+.utility-links svg { color: var(--mc-taupe); }
+.utility-links sup { color: var(--mc-ink); background: var(--mc-orange); }
+.referral { border-radius: 4px; border-color: var(--mc-line); background: var(--mc-card); color: var(--mc-cream); box-shadow: none; }
+
+/* Top-right chips: transparent with a cream hairline */
+.top-chip { border-radius: 999px; background: transparent; color: var(--mc-cream); box-shadow: inset 0 0 0 1px var(--mc-line-2); }
+.top-chip:hover, .top-chip[aria-expanded="true"] { background: rgba(244,237,224,.06); }
+.top-chip .crown { color: var(--mc-orange); }
+
+/* Hero + composer */
+.hero h1 { color: var(--mc-cream); }
+.mode-bar { background: var(--mc-panel) !important; border-color: var(--mc-line) !important; box-shadow: none !important; }
+.mode-bar::before, .mode-bar::after { display: none !important; }
+.mode-bar button { color: var(--mc-taupe); }
+.mode-bar button:hover { color: var(--mc-cream); }
+.mode-bar button[aria-selected="true"], .active-glow { color: var(--mc-ink) !important; background: var(--mc-cream) !important; border-color: transparent !important; box-shadow: none !important; }
+.composer { border-radius: 6px; background: var(--mc-card); border: 1px solid var(--mc-line-2); box-shadow: var(--mc-sh); }
+.composer:focus-within { border-color: var(--mc-cream); }
+.hero .composer::before { display: none; }
+.composer-frame { background: var(--mc-card) !important; border-radius: 5px; color: var(--mc-cream-2); }
+.prompt-row textarea { color: var(--mc-cream); caret-color: var(--mc-orange); }
+.prompt-row textarea::placeholder { color: var(--mc-faint); }
+.attach-box { border-radius: 4px; border-color: var(--mc-line-2); background: transparent; color: var(--mc-cream); }
+.control-pill, .round { border-radius: 999px; background: transparent; color: var(--mc-cream-2); box-shadow: inset 0 0 0 1px var(--mc-line); }
+.control-pill:hover, .round:hover { background: rgba(244,237,224,.06); color: var(--mc-cream); }
+.send { background: var(--mc-orange); color: var(--mc-ink); box-shadow: var(--mc-glow); border-radius: 4px; }
+.send:hover { background: var(--mc-orange-hover); }
+.send:disabled { background: var(--mc-raise); color: var(--mc-faint); box-shadow: none; }
+.credit { color: var(--mc-taupe); }
+
+/* Chips / pills: transparent, cream hairline */
+.pill { border-radius: 999px; color: var(--mc-cream-2); background: transparent; border-color: var(--mc-line-2); }
+.pill:hover, .pill[aria-pressed="true"] { color: var(--mc-cream); background: rgba(244,237,224,.06); border-color: var(--mc-cream); }
+.select-pills button, .category-row button, .template-topics button, .topic { border-radius: 999px; }
+
+/* Primary actions: orange fill, ink text, orange glow, radius 4 */
+.primary, .showcase-cta, .ps-create { background: var(--mc-orange) !important; color: var(--mc-ink) !important; box-shadow: var(--mc-glow); border-color: transparent; border-radius: 4px; }
+.primary:hover, .showcase-cta:hover, .ps-create:hover { background: var(--mc-orange-hover) !important; }
+.primary:active, .showcase-cta:active, .ps-create:active { background: var(--mc-orange-press) !important; }
+.white-pill { border-radius: 4px; background: var(--mc-cream); color: var(--mc-ink); }
+
+/* Cards: dark card, 6px, hairline */
+.feature-card, .tile, .skill-card, .app-tile, .director-card, .pricing-card, .result-card, .showcase-card, .library-pick-card, .marketing-tool, .template-hero { border-radius: 6px; }
+.feature-card, .tile, .skill-card, .app-tile, .director-card, .pricing-card, .result-card, .library-pick-card, .marketing-tool {
+  background: var(--mc-card); color: var(--mc-cream); box-shadow: inset 0 0 0 1px var(--mc-line); }
+.tile:hover, .skill-card:hover, .app-tile:hover, .director-card:hover, .library-pick-card:hover, .marketing-tool:hover { box-shadow: inset 0 0 0 1px var(--mc-line-2), var(--mc-sh); }
+.feature-card picture, .feature-card .poster, .feature-card video { background: var(--mc-raise); }
+.poster.symbol { color: var(--mc-orange); background: radial-gradient(70% 90% at 15% 0%, rgba(255,91,31,.14), transparent 60%), var(--mc-panel); }
+.skill-card .hover-copy { background: linear-gradient(transparent 4%, rgba(9,9,10,.9)); }
+.skill-card .hover-copy, .skill-card .hover-copy * { color: var(--mc-cream); }
+
+/* Big showcase sections: panel with a hairline, faint orange rack light on top */
+.showcase-frame, .viral-templates { background: var(--mc-panel) !important; border: 1px solid var(--mc-line) !important; border-radius: 6px; box-shadow: none; }
+.showcase-frame::before { background: linear-gradient(90deg, transparent, var(--mc-orange) 50%, transparent); opacity: .5; }
+.marketing-ad { background: radial-gradient(70% 90% at 15% 0%, rgba(255,91,31,.14), transparent 60%), #000 !important; color: var(--mc-cream); }
+.marketing-ad * { color: inherit; }
+.marketing-ad .primary { color: var(--mc-ink) !important; }
+.marketing-ad strong { color: var(--mc-orange); }
+.director-hero { background: #000; }
+.director-hero h1 { color: var(--mc-cream); }
+.director-hero h1 b { color: var(--mc-orange); font-family: var(--mc-serif); font-style: italic; font-weight: 500; text-transform: none; }
+.director-card:first-child { background: rgba(9,9,10,.92) !important; color: var(--mc-cream); box-shadow: inset 0 0 0 1px var(--mc-line-2); }
+.director-card:first-child small { color: var(--mc-taupe); }
+.director-card:not(:first-child) { background: var(--mc-cream) !important; color: var(--mc-ink); }
+.director-card:not(:first-child) small { color: #5b4638; }
+.director-card > span { color: var(--mc-ink); background: var(--mc-orange); border-color: var(--mc-orange); }
+
+/* Pricing */
+.pricing-buy { border-radius: 4px; background: var(--mc-cream); color: var(--mc-ink); }
+.pricing-buy:hover { background: var(--mc-cream-2); }
+.pricing-featured .pricing-buy { background: var(--mc-orange); color: var(--mc-ink); box-shadow: var(--mc-glow); }
+.pricing-cost { color: var(--mc-orange); }
+
+/* Director editor */
+.dr-top { background: var(--mc-panel); border-bottom: 1px solid var(--mc-line); color: var(--mc-cream); }
+.dr-top button:hover { background: rgba(244,237,224,.06); }
+.dr-top .dr-outline { color: var(--mc-cream); border-radius: 4px; }
+.dr-top .dr-accent, .dr-accent { border-radius: 4px; background: var(--mc-orange); color: var(--mc-ink); box-shadow: var(--mc-glow); }
+.dr-top button, .dr-dialog button { border-radius: 4px; }
+.dr-rail > button[aria-pressed=true] { color: var(--mc-cream); }
+.dr-rail > button[aria-pressed=true] svg { color: var(--mc-orange); }
+.dr-timeline .dr-clip[aria-pressed=true] { border-color: var(--mc-orange); }
+.dr-dialog { background: var(--mc-panel); color: var(--mc-cream); border: 1px solid var(--mc-line-2); border-radius: 6px; }
+
+/* Popovers, dialogs, notices */
+#popover, dialog#dialog { background: var(--mc-panel); color: var(--mc-cream); border: 1px solid var(--mc-line-2); box-shadow: var(--mc-sh); }
+#popover { border-radius: 6px; }
+#popover:has(.model-picker), #popover:has(.model-mode-picker), #popover:has(.model-config) {
+  background: rgba(17,17,19,.92); backdrop-filter: blur(16px); border-radius: 6px; box-shadow: inset 0 0 0 1px var(--mc-line-2), var(--mc-sh); color: var(--mc-cream); }
+dialog#dialog { border-radius: 6px; }
+dialog#dialog::backdrop { background: rgba(9,9,10,.7); }
+.menu-search, .field input, .field textarea, .field select, .template-search, .gallery-toolbar input, .library-tools input {
+  border-radius: 4px; background: var(--mc-ground); border-color: var(--mc-line-2); color: var(--mc-cream); }
+#notice { background: var(--mc-cream); color: var(--mc-ink); border-radius: 4px; font-family: var(--mc-mono); }

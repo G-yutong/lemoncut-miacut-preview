@@ -1,0 +1,152 @@
+/* Voltline Analytics hand-tuned layer for the Pollo replica (design-system/voltline/DESIGN.md).
+   Loaded after voltline-colors.css (the generated colour mapping). Style only: no layout, text or feature changes.
+   Pills for controls, 18px cards, 12px inputs, ink panels for promos, lime only for the primary action / active item. */
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap");
+
+:root {
+  color-scheme: light;
+  --font: Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+  --vl-display: "Instrument Sans", Inter, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --vl-mono: "JetBrains Mono", "SF Mono", Menlo, monospace;
+  --vl-canvas: #e6eaee; --vl-paper: #fff; --vl-mist: #f2f5f8; --vl-mist-deep: #e8edf2;
+  --vl-ink: #0b1015; --vl-ink-soft: #1a2330; --vl-slate: #6b7785; --vl-faint: #9aa4b1;
+  --vl-line: #d6dce3; --vl-line-soft: #e4e8ed;
+  --vl-lime: #d6ff3d; --vl-lime-deep: #a8cc22; --vl-lime-soft: #eaffa8;
+  --vl-sh-sm: 0 1px 0 rgba(11,16,21,.04), 0 1px 2px rgba(11,16,21,.04);
+  --vl-sh-md: 0 6px 16px rgba(11,16,21,.05), 0 1px 2px rgba(11,16,21,.04);
+  --vl-sh-lg: 0 18px 38px rgba(11,16,21,.06), 0 2px 6px rgba(11,16,21,.04);
+  --vl-sh-xl: 0 28px 60px rgba(11,16,21,.08), 0 8px 16px rgba(11,16,21,.05);
+  --vl-halo: 0 0 0 1px rgba(168,204,34,.4), 0 8px 22px rgba(214,255,61,.35);
+  --vl-ring: 0 0 0 3px rgba(168,204,34,.35);
+  --vl-ink-wash: radial-gradient(70% 90% at 15% 0%, rgba(214,255,61,.10), transparent 60%);
+}
+body { -webkit-font-smoothing: antialiased; }
+::selection { background: var(--vl-lime-soft); color: var(--vl-ink); }
+button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, select:focus-visible { outline: none; box-shadow: var(--vl-ring); }
+h1, h2, h3, .strip-title, .menu-title, .pricing-head, .dialog-head h2 { font-family: var(--vl-display); }
+.credit, .pricing-cost, .pricing-credits, .file-badge { font-family: var(--vl-mono); font-variant-numeric: tabular-nums; }
+
+/* Accent used as text → ink (lime is a fill, never a text colour on paper) */
+.side-link[aria-current="page"], .side-link em, .strip-title b, .categorised h2 b, .category-row button[aria-current="true"],
+.menu-row span:last-child, .app-route-tabs a[aria-current=page], .mobile-nav a[aria-current="page"],
+.dr-import-head > button[aria-pressed=true], .pricing-packs > h3, #popover .model-choice-check, .dr-sample-label { color: var(--vl-ink); }
+.strip-title b, .categorised h2 b { background: linear-gradient(transparent 58%, var(--vl-lime) 58%); }
+
+/* Top promo banner: ink panel, light text, one lime action */
+#banner { background: var(--vl-ink); color: #fff; }
+#banner .banner-body, #banner .banner-body * { color: #e6eaee; }
+#banner .banner-body strong { color: var(--vl-lime); font-family: var(--vl-display); }
+#banner .banner-clock { color: var(--vl-lime); background: rgba(214,255,61,.14); }
+#banner .banner-body .unlock { color: var(--vl-ink); background: var(--vl-lime); box-shadow: var(--vl-halo); }
+#banner .banner-dismiss, #banner .banner-dismiss * { color: #e6eaee; }
+#banner .ic:hover { background: rgba(255,255,255,.08); }
+
+/* Sidebar: paper card, pill links, active = mist pill + lime-deep icon */
+#sidebar { border-radius: 18px; background: var(--vl-paper); border-color: var(--vl-line); box-shadow: var(--vl-sh-sm); }
+.wordmark img { filter: brightness(0) saturate(100%); opacity: .92; }
+.wordmark { color: var(--vl-ink); }
+.side-link { border-radius: 999px; color: var(--vl-slate); }
+.side-link:hover { background-color: var(--vl-mist); color: var(--vl-ink); }
+.side-link[aria-current="page"] { background: var(--vl-mist); box-shadow: inset 0 0 0 1px var(--vl-line); }
+.side-link[aria-current="page"] svg { color: var(--vl-lime-deep); }
+.side-link em { background: var(--vl-lime-soft); }
+.side-heading { color: var(--vl-faint); }
+.utility-links, .utility-links a { color: var(--vl-ink); }
+.utility-links svg { color: var(--vl-slate); }
+.utility-links sup { color: var(--vl-ink); background: var(--vl-lime); }
+.referral { border-radius: 14px; border-color: var(--vl-line); background: var(--vl-mist); color: var(--vl-ink); box-shadow: none; }
+
+/* Top-right chips */
+.top-chip { border-radius: 999px; background: var(--vl-paper); color: var(--vl-ink); box-shadow: inset 0 0 0 1px var(--vl-line); }
+.top-chip:hover, .top-chip[aria-expanded="true"] { background: var(--vl-mist); }
+.top-chip .crown { color: var(--vl-lime-deep); }
+
+/* Hero + composer: no glows; paper composer, mist pill rail */
+.hero h1 { font-family: var(--vl-display); color: var(--vl-ink); }
+.mode-bar { background: var(--vl-mist) !important; border-color: var(--vl-line) !important; box-shadow: none !important; }
+.mode-bar::before, .mode-bar::after { display: none !important; }
+.mode-bar button { color: var(--vl-slate); }
+.mode-bar button:hover { color: var(--vl-ink); }
+.mode-bar button[aria-selected="true"], .active-glow { color: var(--vl-ink) !important; background: var(--vl-paper) !important; border-color: transparent !important; box-shadow: var(--vl-sh-sm) !important; }
+.composer { border-radius: 24px; background: var(--vl-paper); border: 1px solid var(--vl-line); box-shadow: var(--vl-sh-lg); }
+.composer:focus-within { border-color: var(--vl-lime-deep); box-shadow: var(--vl-sh-lg), var(--vl-ring); }
+.hero .composer::before { display: none; }
+.composer-frame { background: var(--vl-paper) !important; border-radius: 23px; color: var(--vl-slate); }
+.prompt-row textarea { color: var(--vl-ink); }
+.prompt-row textarea::placeholder { color: var(--vl-faint); }
+.attach-box { border-radius: 12px; border-color: var(--vl-line); background: var(--vl-mist); color: var(--vl-ink); }
+.control-pill, .round { border-radius: 999px; background: var(--vl-mist); color: var(--vl-ink); }
+.control-pill:hover, .round:hover { background: var(--vl-mist-deep); }
+.send { background: var(--vl-lime); color: var(--vl-ink); box-shadow: var(--vl-halo); }
+.send:disabled { background: var(--vl-mist-deep); color: var(--vl-faint); box-shadow: none; }
+.credit { color: var(--vl-slate); }
+
+/* Pills / chips / buttons */
+.pill { border-radius: 999px; color: var(--vl-ink); background: var(--vl-paper); border-color: var(--vl-line); }
+.pill:hover, .pill[aria-pressed="true"] { color: var(--vl-ink); background: var(--vl-mist); border-color: var(--vl-slate); }
+.primary, .showcase-cta, .ps-create { background: var(--vl-lime) !important; color: var(--vl-ink) !important; box-shadow: var(--vl-halo); border-color: transparent; }
+.primary:hover, .showcase-cta:hover, .ps-create:hover { background: var(--vl-lime-deep) !important; }
+.white-pill { border-radius: 999px; background: var(--vl-ink); color: #fff; }
+.select-pills button, .category-row button, .template-topics button, .topic { border-radius: 999px; }
+
+/* Cards: paper, 18px, hairline */
+.feature-card, .tile, .skill-card, .app-tile, .director-card, .pricing-card, .result-card, .showcase-card, .library-pick-card, .marketing-tool, .template-hero { border-radius: 18px; }
+.feature-card, .tile, .skill-card, .app-tile, .director-card, .pricing-card, .result-card, .library-pick-card, .marketing-tool {
+  background: var(--vl-paper); color: var(--vl-ink); box-shadow: inset 0 0 0 1px var(--vl-line), var(--vl-sh-sm); }
+.tile:hover, .skill-card:hover, .app-tile:hover, .director-card:hover, .library-pick-card:hover, .marketing-tool:hover { background: var(--vl-paper); box-shadow: inset 0 0 0 1px var(--vl-slate), var(--vl-sh-md); }
+.feature-card picture, .feature-card .poster, .feature-card video { background: var(--vl-mist-deep); }
+.poster.symbol { color: var(--vl-lime); background: var(--vl-ink-wash), var(--vl-ink); }
+/* Text drawn over pictures stays light on its dark gradient */
+.skill-card .hover-copy { background: linear-gradient(transparent 4%, rgba(11,16,21,.88)); }
+.skill-card .hover-copy, .skill-card .hover-copy * { color: #fff; }
+
+/* Big showcase sections: paper panels with a hairline — no coloured wash */
+.showcase-frame, .viral-templates { background: var(--vl-paper) !important; border: 1px solid var(--vl-line) !important; border-radius: 28px; box-shadow: var(--vl-sh-sm); }
+.showcase-frame::before { background: linear-gradient(90deg, transparent, var(--vl-lime-deep) 50%, transparent); opacity: .6; }
+/* Promo panels: ink with a faint lime wash */
+.marketing-ad { background: var(--vl-ink-wash), var(--vl-ink) !important; color: #fff; }
+.marketing-ad * { color: inherit; }
+.marketing-ad .primary { color: var(--vl-ink) !important; }
+.marketing-ad strong { color: var(--vl-lime); }
+/* Director hero keeps its photo; the headline stays light on it, one lime-washed word */
+.director-hero { background: var(--vl-ink); }
+.director-hero h1 { color: #fff; font-family: var(--vl-display); }
+.director-hero h1 b { color: #fff; background: linear-gradient(transparent 62%, rgba(214,255,61,.85) 62%); }
+/* Two actions on the photo: the primary one is an ink card, the other a paper card */
+.director-card { border-radius: 18px; }
+.director-card:first-child { background: var(--vl-ink-wash), rgba(11,16,21,.92) !important; color: #fff; box-shadow: 0 0 0 1px rgba(255,255,255,.08); }
+.director-card:first-child small { color: #9aa4b1; }
+.director-card:not(:first-child) { background: var(--vl-paper) !important; color: var(--vl-ink); }
+.director-card:not(:first-child) small { color: var(--vl-slate); }
+.director-card > span { color: var(--vl-ink); background: var(--vl-lime); border-color: var(--vl-lime-deep); }
+
+/* Pricing: ink pill buttons, the featured plan's is the lime one */
+.pricing-buy { border-radius: 999px; background: var(--vl-ink); color: #fff; }
+.pricing-buy:hover { background: var(--vl-ink-soft); }
+.pricing-featured .pricing-buy { background: var(--vl-lime); color: var(--vl-ink); box-shadow: var(--vl-halo); }
+.pricing-featured .pricing-buy:hover { background: var(--vl-lime-deep); }
+.pricing-card { border-radius: 18px; }
+/* Director editor: light chrome like the rest; the video stage stays dark; ink chips keep light text */
+.dr-top { background: var(--vl-paper); border-bottom: 1px solid var(--vl-line); color: var(--vl-ink); }
+.dr-top button:hover { background: var(--vl-mist); }
+.dr-top button[data-dr=leave] { background: var(--vl-mist); }
+.dr-top .dr-outline { color: var(--vl-ink); border-radius: 999px; }
+.dr-top .dr-accent, .dr-accent { border-radius: 999px; background: var(--vl-lime); color: var(--vl-ink); }
+.dr-top button, .dr-dialog button { border-radius: 999px; }
+.dr-rail > button[aria-pressed=true] { color: var(--vl-ink); }
+.dr-rail > button[aria-pressed=true] svg { color: var(--vl-lime-deep); }
+.dr-timeline .dr-clip[aria-pressed=true] { border-color: var(--vl-lime); }
+.dr-dialog { background: var(--vl-paper); }
+.dr-playhead span, .dr-dialog .dr-neutral { color: #fff; }
+
+/* Popovers, dialogs, notices */
+#popover, dialog#dialog { background: var(--vl-paper); color: var(--vl-ink); border: 1px solid var(--vl-line); box-shadow: var(--vl-sh-xl); }
+#popover { border-radius: 18px; }
+#popover:has(.model-picker), #popover:has(.model-mode-picker), #popover:has(.model-config) {
+  background: rgba(255,255,255,.9); backdrop-filter: blur(16px) saturate(160%); border-radius: 18px;
+  box-shadow: inset 0 0 0 1px var(--vl-line), var(--vl-sh-xl); color: var(--vl-ink); }
+dialog#dialog { border-radius: 24px; }
+dialog#dialog::backdrop { background: rgba(11,16,21,.35); }
+.menu-search, .field input, .field textarea, .field select, .template-search, .gallery-toolbar input, .library-tools input {
+  border-radius: 12px; background: var(--vl-mist); border-color: var(--vl-line); color: var(--vl-ink); }
+#notice { background: var(--vl-ink); color: #fff; border-radius: 999px; }

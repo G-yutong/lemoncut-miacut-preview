@@ -1,0 +1,165 @@
+/* Mia Cut layer for the Renoise replica (design-system/miacut/DESIGN.md). Style only: no layout, size, text
+   or interaction changes. Renoise is a Tailwind v4 build whose colours come from --color-* tokens, so this file
+   re-points those tokens: dark = Mia Cut near-black ground / cream text / one orange signal (default theme),
+   light = Mia cream paper sheet with ink text. Then it fixes the few hard-coded spots. */
+@import url("./assets/fonts/miacut/miacut-fonts.css");
+
+:root, :host {
+  --mc-ground: #09090A; --mc-panel: #111113; --mc-card: #171614; --mc-raise: #1F1D1A; --mc-press: #2A2724;
+  --mc-cream: #F4EDE0; --mc-cream-2: #DDD5C6; --mc-paper-2: #EBE1D1; --mc-taupe: #B4AA98; --mc-ink: #160903;
+  --mc-orange: #FF5B1F; --mc-orange-hover: #FF6A33; --mc-orange-press: #E04A12;
+  --mc-line: rgba(244,237,224,.15); --mc-line-2: rgba(244,237,224,.30);
+  --mc-glow: 0 16px 38px -14px rgba(255,91,31,.75);
+
+  /* Type */
+  --font-sans: "Libre Franklin", var(--font-locale-fallback, "PingFang SC"), "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-mono: "Martian Mono", "SF Mono", Menlo, monospace;
+  --font-ui-hero: "League Gothic", "PingFang SC", "Microsoft YaHei", Impact, sans-serif;
+  /* Corners: Mia is sharp (buttons 4, cards 3–6); pills stay pills */
+  --radius-sm: 3px; --radius-md: 4px; --radius-lg: 4px; --radius-xl: 6px; --radius-2xl: 6px; --radius-3xl: 8px; --radius-4xl: 10px;
+
+  /* Light theme = cream paper */
+  --color-surface-canvas: var(--mc-cream);
+  --color-surface-raised: #FBF7EF;
+  --color-surface-card: #FBF7EF;
+  --color-surface-card-strong: var(--mc-paper-2);
+  --color-surface-subtle: rgba(22,9,3,.05);
+  --color-surface-strong: rgba(22,9,3,.09);
+  --color-surface-popover: #FBF7EF;
+  --color-surface-popover-strong: var(--mc-paper-2);
+  --color-content-primary: var(--mc-ink);
+  --color-content-secondary: rgba(22,9,3,.64);
+  --color-content-tertiary: rgba(22,9,3,.44);
+  --color-content-disabled: rgba(22,9,3,.3);
+  --color-content-link: var(--mc-orange-press);
+  --color-border-subtle: rgba(22,9,3,.08);
+  --color-border-default: rgba(22,9,3,.16);
+  --color-border-strong: rgba(22,9,3,.36);
+  --color-action-primary-bg: var(--mc-ink);
+  --color-action-primary-fg: var(--mc-cream);
+
+  /* Accent: the one orange signal, ink text on it */
+  --color-accent-default: var(--mc-orange);
+  --color-accent: var(--mc-orange);
+  --color-accent-strong: var(--mc-orange-press);
+  --color-accent-subtle: rgba(255,91,31,.12);
+  --color-accent-tint-bg: rgba(255,91,31,.2);
+  --color-content-on-accent: var(--mc-ink);
+  --color-action-accent-bg: var(--mc-orange);
+  --color-action-accent-bg-hover: var(--mc-orange-hover);
+  --color-action-accent-bg-pressed: var(--mc-orange-press);
+  --mst-orange: var(--mc-orange);
+  --ast-accent: var(--mc-orange);
+  --rc-focus-color: var(--mc-cream);
+}
+
+/* Dark theme (default) = Mia Cut */
+:root.dark {
+  --color-surface-canvas: var(--mc-ground);
+  --color-surface-raised: rgba(244,237,224,.06);
+  --color-surface-subtle: rgba(244,237,224,.08);
+  --color-surface-strong: rgba(244,237,224,.13);
+  --color-surface-inverse: var(--mc-cream);
+  --color-surface-paywall-card: var(--mc-raise);
+  --color-surface-chat-card: var(--mc-raise);
+  --color-surface-menu-dark: var(--mc-panel);
+  --color-surface-popover: var(--mc-panel);
+  --color-surface-popover-strong: var(--mc-raise);
+  --color-surface-card: var(--mc-card);
+  --color-surface-card-strong: var(--mc-raise);
+  --color-content-primary: var(--mc-cream);
+  --color-content-secondary: rgba(244,237,224,.64);
+  --color-content-tertiary: rgba(244,237,224,.44);
+  --color-content-disabled: rgba(244,237,224,.3);
+  --color-content-link: var(--mc-orange);
+  --color-content-primary-inverse: var(--mc-ink);
+  --color-border-subtle: rgba(244,237,224,.1);
+  --color-border-default: var(--mc-line);
+  --color-border-strong: var(--mc-line-2);
+  --color-border-divider: rgba(244,237,224,.12);
+  --color-accent-strong: var(--mc-orange-press);
+  --color-accent-subtle: rgba(255,91,31,.12);
+  --color-soft-cyan: rgba(255,91,31,.12);
+  --color-new-tag-bg: rgba(255,91,31,.3);
+  --color-new-tag-fg: #FF7A4D;
+  --color-action-primary-bg: var(--mc-cream);
+  --color-action-primary-bg-hover: var(--mc-cream-2);
+  --color-action-primary-bg-pressed: #E8DFCF;
+  --color-action-primary-fg: var(--mc-ink);
+  --color-action-secondary-bg: var(--mc-press);
+  --color-action-secondary-bg-hover: #34302C;
+  --color-action-secondary-bg-pressed: #3E3934;
+  --color-action-secondary-fg: var(--mc-cream);
+  --color-action-accent-bg-hover: var(--mc-orange-hover);
+  --color-action-accent-bg-pressed: var(--mc-orange-press);
+}
+:root.dark body { background: var(--mc-ground); }
+body { -webkit-font-smoothing: antialiased; }
+::selection { background: var(--mc-orange); color: var(--mc-ink); }
+:where(button, a, input, textarea, select, [contenteditable]):focus-visible { outline: 2px solid var(--color-content-primary) !important; outline-offset: 2px; box-shadow: none !important; }
+h1, h2, h3, .replica-recent > h2 { font-family: "League Gothic", "PingFang SC", "Microsoft YaHei", Impact, sans-serif; text-transform: uppercase; font-synthesis: none; }
+.replica-project-date, .replica-account-plan { font-family: "Martian Mono", "SF Mono", Menlo, "PingFang SC", monospace; font-variant-numeric: tabular-nums; }
+
+/* Original Renoise orange SVG fills → Mia orange */
+svg [fill="#e64b22" i] { fill: var(--mc-orange); }
+svg [stroke="#e64b22" i] { stroke: var(--mc-orange); }
+
+/* Sidebar: panel column with a hairline */
+:root.dark aside[class*="w-[160px]"] { background: var(--mc-panel) !important; border-color: var(--mc-line) !important; }
+aside[class*="w-[160px]"] button, aside[class*="w-[160px]"] a { border-radius: 4px; }
+
+/* Send / primary accent buttons: orange, ink glyph, orange glow, radius 4 */
+[data-agent-composer-send], [class*="bg-[color:var(--color-accent-default)]"], [class*="bg-[color:var(--color-action-accent-bg)]"] { color: var(--mc-ink) !important; box-shadow: var(--mc-glow); }
+[data-agent-composer-send] { border-radius: 4px !important; }
+[data-agent-composer-send]:disabled { background: var(--color-surface-strong) !important; color: var(--color-content-tertiary) !important; box-shadow: none; }
+
+/* Promo banner: black strip, orange signal */
+.magi2-top-banner { --magi2-poster-ink: var(--mc-cream); --bf79-tb-muted: var(--mc-taupe); --bf79-tb-rule: rgba(255,91,31,.35);
+  color: var(--mc-cream); background: radial-gradient(60% 180% at 50% 100%, rgba(255,91,31,.14), transparent 70%), #000 !important; border-bottom: 1px solid var(--mc-line); }
+.magi2-top-banner::after { display: none; }
+.magi2-top-banner .top-banner-close:hover { background: rgba(244,237,224,.1); }
+
+/* Agent composer: card with a hairline, sharp corners */
+[class*="@container/agent-composer"] { background: var(--color-surface-card) !important; box-shadow: inset 0 0 0 1px var(--color-border-strong), 0 24px 60px -24px rgba(0,0,0,.6); border-radius: 6px; }
+[class*="@container/agent-composer"]:focus-within { box-shadow: inset 0 0 0 1px var(--color-content-primary), 0 24px 60px -24px rgba(0,0,0,.6); }
+[class*="@container/agent-composer"] button:not([data-agent-composer-send]) { border-radius: 999px; }
+
+/* Recent projects */
+.replica-project-thumbnail { border-radius: 6px; background: var(--color-surface-card); box-shadow: inset 0 0 0 1px var(--color-border-default); }
+.replica-project:first-child .replica-project-thumbnail { background: transparent; box-shadow: none; }
+.replica-project:hover .replica-project-thumbnail { box-shadow: inset 0 0 0 1px var(--color-border-strong); }
+.replica-account { border-radius: 4px; }
+
+/* Template detail modal (LemonCut addition): lime → Mia orange, Mia ground and hairlines */
+#lc-template-modal.lc-tpl { background: var(--mc-ground); color: var(--mc-cream); }
+#lc-template-modal .lc-tpl-title { font-family: "League Gothic", "PingFang SC", Impact, sans-serif; text-transform: uppercase; color: var(--mc-cream); }
+#lc-template-modal .lc-tpl-desc, #lc-template-modal .lc-tpl-note, #lc-template-modal .lc-tpl-prompt textarea::placeholder { color: var(--mc-taupe); }
+#lc-template-modal .lc-tpl-frame { border-radius: 6px; background: var(--mc-card); box-shadow: 0 0 0 1px var(--mc-line-2); }
+#lc-template-modal .lc-tpl-pip { border-color: var(--mc-cream); border-radius: 3px; background: var(--mc-card); }
+#lc-template-modal .lc-tpl-actions button { border-radius: 4px; border-color: var(--mc-line-2); }
+#lc-template-modal .lc-tpl-prompt { border-radius: 6px; background: var(--mc-card); box-shadow: inset 0 0 0 1px var(--mc-line); }
+#lc-template-modal .lc-tpl-chip { background: rgba(244,237,224,.1); }
+#lc-template-modal .lc-tpl-confirm { font-family: "Martian Mono", monospace; color: var(--mc-taupe); border-color: var(--mc-line-2); }
+#lc-template-modal .lc-tpl-make { border-radius: 4px; background: var(--mc-orange); color: var(--mc-ink) !important; box-shadow: var(--mc-glow); }
+#lc-template-modal .lc-tpl-make:hover { background: var(--mc-orange-hover); }
+#lc-template-modal .lc-tpl-close { border-color: var(--mc-line-2); background: transparent; }
+#lc-template-modal :focus-visible { outline-color: var(--mc-cream); }
+#lc-template-modal .lc-tpl-picker { border-radius: 6px; background: var(--mc-panel); border-color: var(--mc-line-2); }
+#lc-template-modal .lc-tpl-picker-grid button { border-radius: 4px; background: var(--mc-ground); }
+#lc-template-modal .lc-tpl-picker-grid button[aria-pressed="true"] { border-color: var(--mc-orange); }
+#lc-template-modal .lc-tpl-picker footer button { border-radius: 4px; background: var(--mc-orange); color: var(--mc-ink) !important; }
+
+/* Banner CTA chip: orange, ink text */
+.magi2-top-banner .magi2-glow-chip { background: var(--mc-orange) !important; color: var(--mc-ink) !important; border-radius: 4px; box-shadow: var(--mc-glow) !important; }
+
+/* Canvas workbench (own --rc-* tokens) */
+.rc-workbench { --rc-line: rgba(22,9,3,.12); --rc-panel: #FBF7EF; --rc-ink: var(--mc-ink); --rc-muted: rgba(22,9,3,.56); --rc-field: var(--mc-paper-2); }
+html.dark .rc-workbench { --rc-line: var(--mc-line); --rc-panel: var(--mc-panel); --rc-ink: var(--mc-cream); --rc-muted: var(--mc-taupe); --rc-field: var(--mc-raise); }
+html.dark .rc-stage { background-color: var(--mc-ground); }
+.rc-composer { border-radius: 6px; }
+.rc-composer textarea::placeholder { color: var(--rc-muted); }
+.rc-composer-actions .rc-send { background-color: var(--mc-orange); color: var(--mc-ink); border-radius: 4px; box-shadow: var(--mc-glow); }
+.rc-composer-actions .rc-send:hover { background-color: var(--mc-orange-hover); }
+.rc-composer-actions .rc-send:disabled { background: var(--mc-press); color: var(--mc-taupe); box-shadow: none; }
+.rc-composer-actions .rc-confirm { font-family: "Martian Mono", "SF Mono", Menlo, monospace; }
+.rc-node-toolbar, .rc-node-prompt { border-radius: 6px; }

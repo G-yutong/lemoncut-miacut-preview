@@ -1,0 +1,80 @@
+/* Mia Cut signature layer (2026-12-07, user: "布局不动，风格做足"). Block positions and interactions stay;
+   this layer may enlarge display type and change surfaces so the Mia Cut look is unmistakable:
+   1) poster display type: League Gothic + ZCOOL QingKe HuangYou (tall condensed CJK), uppercase, big;
+   2) serif-italic accent words in orange (Fraunces + Noto Serif SC);
+   3) Martian Mono uppercase micro labels;
+   4) cream paper sheets (composer, dialogs) with ink text;
+   5) cinematic ground: warm top haze, vignette, film grain. */
+@import url("https://fonts.googleapis.com/css2?family=ZCOOL+QingKe+HuangYou&family=Noto+Serif+SC:wght@600;700&display=swap");
+
+:root {
+  --mc-display: "League Gothic", "ZCOOL QingKe HuangYou", "PingFang SC", Impact, sans-serif;
+  --mc-serif-cn: "Fraunces", "Noto Serif SC", "Songti SC", Georgia, serif;
+  --mc-grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* 5 — cinematic ground */
+body { background: radial-gradient(90% 60% at 50% -8%, rgba(122,58,28,.55), transparent 60%), var(--mc-ground) fixed; }
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(130% 110% at 50% 45%, transparent 55%, rgba(0,0,0,.6)); }
+body::after { content: ""; position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; opacity: .09; mix-blend-mode: overlay; background-image: var(--mc-grain); }
+
+/* 1 — poster display type */
+h1, h2, .strip-title, .dialog-head h2, .menu-title, .pricing-head { font-family: var(--mc-display); font-weight: 400 !important; text-transform: uppercase; letter-spacing: .01em; font-synthesis: none; color: var(--mc-cream); }
+.hero h1 { font-size: 64px; line-height: 1.02; }
+.director-hero h1 { font-family: var(--mc-display); font-size: 104px; line-height: 1.04; }
+.showcase-frame h2, .highlights h2 { font-size: 72px; line-height: 1; }
+.viral-templates h2 { font-size: 56px; line-height: .95; }
+.strip-title { font-size: 40px; line-height: .95; }
+.template-content > h2, .director-projects h2, .categorised h2, .apps-page h2 { font-size: 30px; line-height: 1; }
+.dialog-head h2 { font-size: 26px; }
+
+/* 2 — serif italic accent (orange), the only serif */
+.strip-title b, .categorised h2 b, .director-hero h1 b, .highlights h2 b, .showcase-frame h2 b { font-family: var(--mc-serif-cn); font-style: italic; font-weight: 600 !important; text-transform: none; letter-spacing: -.02em; color: var(--mc-orange); background: none; }
+#banner .banner-body strong { font-family: var(--mc-serif-cn); }
+
+/* 3 — mono micro labels */
+.side-heading, .pill, .control-pill, .category-row button, .template-topics button, .topic, .select-pills button, .mode-bar button, .top-chip, .credit, .file-badge, .utility-links a, .dr-sample-label, .showcase-cta, .white-pill, #banner .unlock, .feature-card small, .feature-card p {
+  font-family: "Martian Mono", "SF Mono", Menlo, "PingFang SC", monospace; letter-spacing: .04em; text-transform: uppercase; }
+.feature-card h3, .feature-card strong { font-family: var(--font); }
+
+/* 4 — cream paper sheets: the composer and dialogs */
+.composer, .composer-frame { background: var(--mc-cream) !important; color: var(--mc-ink); border-color: transparent; }
+.composer { box-shadow: 0 0 0 1px rgba(244,237,224,.4), 0 40px 80px -30px #000, 0 0 60px -10px rgba(255,91,31,.25); border-radius: 3px; }
+.composer:focus-within { box-shadow: 0 0 0 2px var(--mc-orange), 0 40px 80px -30px #000; }
+.composer-frame { border-radius: 3px; }
+.prompt-row textarea { color: var(--mc-ink); }
+.prompt-row textarea::placeholder { color: rgba(22,9,3,.5); }
+.composer .control-pill, .composer .round { color: var(--mc-ink); box-shadow: inset 0 0 0 1px rgba(22,9,3,.22); }
+.composer .control-pill:hover, .composer .round:hover { background: rgba(22,9,3,.06); }
+.composer .attach-box { border: 1px dashed rgba(22,9,3,.4); color: var(--mc-ink); }
+.composer svg { color: currentColor; }
+.composer .credit { color: rgba(22,9,3,.6); }
+dialog#dialog, .dr-dialog { background: var(--mc-cream); color: var(--mc-ink); border-color: transparent; border-radius: 3px; }
+dialog#dialog *:not(.primary):not(video):not(img), .dr-dialog *:not(.primary):not(button[type=submit]) { border-color: rgba(22,9,3,.18); }
+dialog#dialog .dialog-head, .dr-dialog header { border-bottom: 1px dashed rgba(22,9,3,.3); }
+dialog#dialog h2, .dr-dialog h2 { color: var(--mc-ink); }
+dialog#dialog p, dialog#dialog small, .dr-dialog p { color: #5b4638; }
+dialog#dialog .field input, dialog#dialog .field textarea, .dr-dialog input { background: #fffaf0; color: var(--mc-ink); border-color: rgba(22,9,3,.25); }
+
+/* Orange CTA: League Gothic caps like Mia's "LET MIA EDIT MY REELS" */
+.primary, .showcase-cta, .ps-create, .send, .dr-accent { font-family: var(--mc-display) !important; font-weight: 400 !important; letter-spacing: .04em; text-transform: uppercase; }
+.showcase-cta, .ps-create { font-size: 22px; }
+
+/* Cards: picture frames like Mia's fan covers — cream rim, sharp */
+.feature-card picture, .feature-card video, .feature-card img, .tile img, .tile video { border-radius: 3px; }
+.feature-card, .tile, .skill-card, .result-card { box-shadow: inset 0 0 0 1px rgba(244,237,224,.18); }
+.composer button:not(.send), .composer .prompt-tools, .composer .prompt-tools * { color: var(--mc-ink) !important; }
+.composer .prompt-tools button:hover { background: rgba(22,9,3,.06); }
+.composer .send:disabled { background: rgba(22,9,3,.12); color: rgba(22,9,3,.45); }
+
+/* Phones: poster type scales down so nothing overflows */
+@media (max-width: 760px) {
+  .hero h1 { font-size: 40px; }
+  .director-hero h1 { font-size: 56px; }
+  .showcase-frame h2, .highlights h2 { font-size: 44px; }
+  .viral-templates h2 { font-size: 36px; }
+  .strip-title { font-size: 30px; }
+}
+
+/* English build: the three sidebar-footer labels must fit their small columns */
+html[lang="en"] .utility-links a { font-family: var(--font); text-transform: none; letter-spacing: 0; font-size: 11px; }
