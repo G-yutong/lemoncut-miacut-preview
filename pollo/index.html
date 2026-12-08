@@ -2,12 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <script src="./i18n-en.js"></script>
   <script src="../demo-api.js"></script>
-  <script>/* Mia Cut theme: dark by default; light via the Theme menu (remembered) or ?theme=light */
-  (function(){try{var q=new URLSearchParams(location.search).get("theme");if(q==="light"||q==="dark")localStorage.setItem("mc-theme",q);var t=localStorage.getItem("mc-theme")||"dark";if(t==="system")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.classList.toggle("mc-light",t==="light");}catch(e){}})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark light">
   <meta name="description" content="LemonCut：写下需求，智能体帮你做出视频，还能对话修改。">
   <link rel="icon" type="image/svg+xml" href="./assets/lemoncut-mark.svg">
   <title>首页 | LemonCut</title>
@@ -16,11 +12,8 @@
   <link rel="stylesheet" href="./director.css">
   <link rel="stylesheet" href="./showcases.css">
   <link rel="stylesheet" href="./ad-library.css">
-  <link rel="stylesheet" href="./miacut-colors.css">
-  <link rel="stylesheet" href="./miacut-colors-light.css">
-  <link rel="stylesheet" href="./miacut.css">
-  <link rel="stylesheet" href="./miacut-signature.css">
-  <link rel="stylesheet" href="./miacut-light.css">
+  <!-- Theme stylesheets (black = Mia Cut, white = Voltline) and the English layer are written by mc-prefs.js -->
+  <script src="./mc-prefs.js"></script>
   <script defer src="./lemoncut.js"></script>
   <script defer src="./media.js"></script>
   <script defer src="./models.js"></script>

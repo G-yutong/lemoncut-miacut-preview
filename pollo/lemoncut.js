@@ -353,7 +353,7 @@ window.lemoncut = (() => {
   let draft = null;
   const attachments = [];
   async function ensureDraft() {
-    if (!draft) draft = api("/api/agent/sessions", { method: "POST", body: { target: { kind: "draft", clientSessionId: uid() }, locale: "en" } }).catch(error => { draft = null; throw error; });
+    if (!draft) draft = api("/api/agent/sessions", { method: "POST", body: { target: { kind: "draft", clientSessionId: uid() }, locale: window.MC_LANG === "zh" ? "zh-Hans" : "en" } }).catch(error => { draft = null; throw error; });
     return draft;
   }
   async function uploadFile(file, sessionId, row, onProgress) {
@@ -426,7 +426,7 @@ window.lemoncut = (() => {
     if (!list.length) { hooks.flash("资产库只支持图片或视频"); return; }
     hooks.flash(`正在上传 ${list.length} 个素材到 LemonCut 资产库…`);
     let session;
-    try { session = await api("/api/agent/sessions", { method: "POST", body: { target: { kind: "draft", clientSessionId: `library-${uid()}` }, locale: "en" } }); }
+    try { session = await api("/api/agent/sessions", { method: "POST", body: { target: { kind: "draft", clientSessionId: `library-${uid()}` }, locale: window.MC_LANG === "zh" ? "zh-Hans" : "en" } }); }
     catch (error) { hooks.flash(`上传失败：${error.message}`, 6000); return; }
     let added = 0;
     for (const file of list) {
@@ -660,7 +660,7 @@ window.lemoncut = (() => {
   async function followUp(videoId, text, surface) {
     let session;
     try {
-      session = await api("/api/agent/sessions", { method: "POST", body: { target: { kind: "video", videoId }, locale: "en" } });
+      session = await api("/api/agent/sessions", { method: "POST", body: { target: { kind: "video", videoId }, locale: window.MC_LANG === "zh" ? "zh-Hans" : "en" } });
       await api(`/api/agent/sessions/${session.id}/messages`, { method: "POST", body: { clientMessageId: uid(), text } });
     } catch (error) { surface.fail(`发送失败：${error.message}`); return; }
     surface.progress("Agent 正在理解修改要求…");

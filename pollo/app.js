@@ -740,7 +740,7 @@ document.addEventListener("click", event=>{
   const {action:command,id,kind,menu,value,param,target}=trigger.dataset;
   if (trigger.tagName==="A") event.preventDefault();
   const item=catalog.get(id);
-  if (unsupported.has(command) || (command==="set-locale" && value!=="简体中文")) { closeMenu(); flash(lc.UNSUPPORTED); return; }
+  if (unsupported.has(command) || (command==="set-locale" && value==="繁體中文")) { closeMenu(); flash(lc.UNSUPPORTED); return; }
   switch(command) {
     case "menu": showMenu(menu,trigger); break;
     case "goto": closeMenu(); go(value); break;
@@ -892,8 +892,8 @@ document.addEventListener("click", event=>{
       break;
     case "referral": overlay("推荐有礼",'<p>分享邀请后可获得额度。</p>');break;
     case "account-settings": overlay(value||"我的账户",`<p>演示账户 · ${escape(demoPlan)}</p><p>可用 ${escape(demoCredits)} 额度</p>`);break;
-    case "locale": overlay("语言",["简体中文","繁體中文","English"].map(name=>menuRow(name,"set-locale",name,name==="简体中文")).join(""));break;
-    case "set-locale": localeName=value;save("locale",value);closeDialog();break;
+    case "locale": overlay("语言",["简体中文","繁體中文","English"].map(name=>menuRow(name,"set-locale",name,name===(window.MC_LANG==="zh"?"简体中文":"English"))).join(""));break;
+    case "set-locale": localeName=value;save("locale",value);closeDialog();window.mcSetPref("mc-lang",value==="English"?"en":"zh");break;
     case "account-reward": {
       const claimed=load("claimed-credits",false);
       overlay(value,`<p>${claimed?"已领取":"领取免费积分"}</p>${claimed?"":action("领取","account-reward-confirm","","primary")}`);break;
@@ -1030,8 +1030,8 @@ function lcChoose(command, trigger) {
   if (command==="lc-open-video") {closeDialog();location.hash=`director/${trigger.dataset.value}`;return;}
   if (command==="lc-example") {lcExample(trigger.dataset.value);return;}
   if (command==="lc-guide") {overlay("使用说明",`<p>1. 在首页创作框写下视频需求，可以用工具栏选 Skill、风格、画幅时长和配音，用“+”上传参考素材。</p><p>2. 发送后智能体会规划并生成视频，进度显示在“新视频”的卡片里；它有问题会弹窗问你。</p><p>3. 点开成片进入“我的项目”：切换版本、导出下载、复制链接；在版本菜单里选“修改视频”继续对话修改。</p><p>4. 风格库、Skill 风格包、人物口播里点“使用”，就会带进创作框。素材、人物、品牌色在资产库管理。</p>`);return;}
-  if (command==="lc-theme") {const current=(()=>{try{return localStorage.getItem("mc-theme")||"dark";}catch{return "dark";}})();overlay("主题",[["浅色","light"],["深色","dark"],["跟随系统","system"]].map(([name,value])=>menuRow(name,"lc-set-theme",value,value===current)).join(""));return;}
-  if (command==="lc-set-theme") {const value=trigger.dataset.value;try{localStorage.setItem("mc-theme",value);}catch{}const light=value==="system"?matchMedia("(prefers-color-scheme: light)").matches:value==="light";document.documentElement.classList.toggle("mc-light",light);closeDialog();return;}
+  if (command==="lc-theme") {const current=window.MC_THEME_PREF||"dark";overlay("主题",[["白色（Voltline）","light"],["黑色（Mia Cut）","dark"],["跟随系统","system"]].map(([name,value])=>menuRow(name,"lc-set-theme",value,value===current)).join(""));return;}
+  if (command==="lc-set-theme") {closeDialog();window.mcSetPref("mc-theme",trigger.dataset.value);return;}
   if (command==="lc-batches") {closeMenu();libraryTab="智能体";go("assets");return;}
   const result=lc.choose(command,trigger.dataset);
   if (result==="refresh") {closeMenu();refresh(true);}

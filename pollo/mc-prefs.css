@@ -1,0 +1,32 @@
+/* The language / theme switch (bottom right). Styled for both themes. */
+#mc-switch { position: fixed; right: 16px; bottom: 16px; z-index: 9000; display: flex; gap: 6px; padding: 5px; border-radius: 999px;
+  font: 600 12px/1 system-ui, -apple-system, "PingFang SC", sans-serif; letter-spacing: .02em; }
+#mc-switch .mc-seg { display: flex; border-radius: 999px; padding: 2px; }
+#mc-switch button { height: 28px; min-width: 40px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; cursor: pointer; font: inherit; }
+#mc-switch .l-zh::before { content: "中文"; }
+#mc-switch .l-en::before { content: "EN"; }
+#mc-switch .t-white::before { content: "☀ 白"; }
+#mc-switch .t-black::before { content: "☾ 黑"; }
+html[lang="en"] #mc-switch .t-white::before { content: "☀ White"; }
+html[lang="en"] #mc-switch .t-black::before { content: "☾ Black"; }
+#mc-switch button:focus-visible { outline: 2px solid currentColor; outline-offset: 1px; }
+
+/* Black (Mia Cut) */
+.theme-black #mc-switch { background: rgba(17,17,19,.92); box-shadow: 0 0 0 1px rgba(244,237,224,.16), 0 14px 30px -12px rgba(0,0,0,.6); backdrop-filter: blur(10px); }
+.theme-black #mc-switch .mc-seg { background: rgba(244,237,224,.06); }
+.theme-black #mc-switch button { color: #B4AA98; }
+.theme-black #mc-switch button:hover { color: #F4EDE0; }
+.theme-black #mc-switch button[aria-pressed="true"] { background: #FF5B1F; color: #160903; }
+
+/* White (Voltline) */
+.theme-white #mc-switch { background: rgba(255,255,255,.94); box-shadow: 0 0 0 1px rgba(11,16,21,.1), 0 14px 30px -14px rgba(11,16,21,.3); backdrop-filter: blur(10px); }
+.theme-white #mc-switch .mc-seg { background: rgba(11,16,21,.05); }
+.theme-white #mc-switch button { color: #5B6573; }
+.theme-white #mc-switch button:hover { color: #0B1015; }
+.theme-white #mc-switch button[aria-pressed="true"] { background: #D6FF3D; color: #0B1015; }
+
+/* Phones: sit above the bottom navigation */
+@media (max-width: 760px) { #mc-switch { bottom: 76px; right: 10px; } #mc-switch button { min-width: 34px; padding: 0 8px; } }
+
+/* English: the three sidebar-footer labels must fit their small columns (both themes) */
+html[lang="en"] .utility-links a { font-size: 11px; text-transform: none; letter-spacing: 0; }
