@@ -2,31 +2,31 @@
    loaded later so they win). Hand-tuned Mia Cut components follow in miacut.css. */
 /*  ---- from style.css ----  */
 :root:where(.mc-light) {
-    --bg: #ece4d5;
-    --sidebar: #fbf7ef;
-    --card: #fbf7ef;
-    --soft: #e6ddcd;
+    --bg: #f8f8f7;
+    --sidebar: #ffffff;
+    --card: #ffffff;
+    --soft: #f2f1ef;
     --line: rgba(22, 9, 3, 0.12);
     --text: #160903;
-    --muted: #4a3a2f;
-    --faint: #7a6e5d;
+    --muted: #403a36;
+    --faint: #75706a;
     --orange: #ff5b1f;
     --orange-light: #ff5b1f
 }
 :root:where(.mc-light) {
-    scrollbar-color: #7a6e5d transparent
+    scrollbar-color: #75706a transparent
 }
 :where(html.mc-light) button:disabled {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) #banner {
-    background: #f4ede0
+    background: #ffffff
 }
 :where(html.mc-light) .banner-clock {
     background: rgba(255, 91, 31, 0.14)
 }
 :where(html.mc-light) .banner-body .unlock {
-    color: #fbf7ef;
+    color: #ffffff;
     box-shadow: 0 2px rgba(255, 91, 31, 0.3)
 }
 :where(html.mc-light) .ic:hover {
@@ -61,15 +61,15 @@
 }
 :where(html.mc-light) .referral {
     border: 1px solid rgba(22, 9, 3, 0.2);
-    background: radial-gradient(ellipse at right bottom,rgba(255, 91, 31, 0.119),transparent 69%), #fbf7ef;
+    background: radial-gradient(ellipse at right bottom,rgba(255, 91, 31, 0.119),transparent 69%), #ffffff;
     color: #160903;
     box-shadow: 0 0 28px rgba(255, 91, 31, 0.145)
 }
 :where(html.mc-light) .referral small {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .socials {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) #main.home {
     background: radial-gradient(ellipse 64% 680px at 50% 215px, rgba(255, 91, 31, 0.12) 0%, rgba(255, 91, 31, 0.104) 37%, transparent 82%),
@@ -79,14 +79,14 @@
     color: #160903
 }
 :where(html.mc-light) .top-chip:hover, :where(html.mc-light) .top-chip[aria-expanded="true"] {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .top-chip .crown {
     color: #d6440e
 }
 :where(html.mc-light) .avatar {
     color: #160903;
-    background: linear-gradient(145deg,#e6ddcd,#dbd1c0)
+    background: linear-gradient(145deg,#f2f1ef,#e8e7e4)
 }
 :where(html.mc-light) .avatar small {
     color: #160903
@@ -97,7 +97,7 @@
     box-shadow: inset 0 -4px 11px rgba(255, 91, 31, 0.3)
 }
 :where(html.mc-light) .mode-bar button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .mode-bar button[aria-selected="true"], :where(html.mc-light) .active-glow {
     color: #160903 !important;
@@ -106,23 +106,23 @@
     box-shadow: inset 0 -2px 9px rgba(255, 91, 31, 0.3),0 0 13px rgba(255, 91, 31, 0.188)
 }
 :where(html.mc-light) .composer {
-    background: #ece4d5;
+    background: #f8f8f7;
     border: 1px solid rgba(255, 91, 31, 0.6);
     border-top-color: #ff5b1f;
     box-shadow: 0 -2px 34px rgba(255, 91, 31, 0.239)
 }
 :where(html.mc-light) .composer-frame {
-    background: radial-gradient(ellipse at 49% -95%,rgba(255, 91, 31, 0.12) 16%,#ece4d5 70%,#f4ede0 96%)
+    background: radial-gradient(ellipse at 49% -95%,rgba(255, 91, 31, 0.12) 16%,#f8f8f7 70%,#ffffff 96%)
 }
 :where(html.mc-light) .prompt-row textarea::placeholder {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .attach-box {
     border: 1px dashed rgba(22, 9, 3, 0.191);
     background: rgba(22, 9, 3, 0.046)
 }
 :where(html.mc-light) .control {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .control:hover, :where(html.mc-light) .control[aria-expanded="true"] {
     background: rgba(22, 9, 3, 0.064)
@@ -137,13 +137,13 @@
     background: rgba(22, 9, 3, 0.134)
 }
 :where(html.mc-light) .send {
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .send:disabled {
     background: rgba(22, 9, 3, 0.056)
 }
 :where(html.mc-light) .credit {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .space-row {
     background: rgba(22, 9, 3, 0.007)
@@ -153,7 +153,7 @@
     color: #160903
 }
 :where(html.mc-light) .pill {
-    color: #4a3a2f;
+    color: #403a36;
     border: 1px solid rgba(22, 9, 3, 0.113);
     border-top-color: rgba(22, 9, 3, 0.198);
     background: rgba(22, 9, 3, 0.042)
@@ -164,63 +164,63 @@
     border-color: rgba(255, 91, 31, 0.6)
 }
 :where(html.mc-light) .feature-card {
-    background: #ece4d5
+    background: #f8f8f7
 }
 :where(html.mc-light) .feature-card picture, :where(html.mc-light) .feature-card .poster, :where(html.mc-light) .feature-card video {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .poster.symbol {
     color: rgba(214, 68, 14, 0.494);
-    background: radial-gradient(ellipse at 54% 38%,rgba(255, 91, 31, 0.12),rgba(255, 91, 31, 0.12) 62%,#fbf7ef)
+    background: radial-gradient(ellipse at 54% 38%,rgba(255, 91, 31, 0.12),rgba(255, 91, 31, 0.12) 62%,#ffffff)
 }
 :where(html.mc-light) .feature-copy span {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .carousel-next {
     border: 1px solid rgba(22, 9, 3, 0.145);
-    background: #fbf7ef;
+    background: #ffffff;
     color: #160903
 }
 :where(html.mc-light) .strip-title {
     border: 1px solid rgba(22, 9, 3, 0.12);
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) .tile, :where(html.mc-light) .skill-card {
-    background: #e6ddcd;
+    background: #f2f1ef;
     color: #160903
 }
 :where(html.mc-light) .tile:hover, :where(html.mc-light) .skill-card:hover {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .skill-card .hover-copy {
-    background: linear-gradient(transparent 4%, #ece4d5)
+    background: linear-gradient(transparent 4%, #f8f8f7)
 }
 :where(html.mc-light) .hover-copy span {
     color: #160903
 }
 :where(html.mc-light) .select-pills {
-    background: #e6ddcd;
+    background: #f2f1ef;
     border: 1px solid rgba(22, 9, 3, 0.078)
 }
 :where(html.mc-light) .select-pills button[aria-pressed="true"] {
-    background: #e6ddcd;
+    background: #f2f1ef;
     color: #160903
 }
 :where(html.mc-light) .category-row button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .highlights {
-    background: linear-gradient(120deg,#fbf7ef,rgba(255, 91, 31, 0.12))
+    background: linear-gradient(120deg,#ffffff,rgba(255, 91, 31, 0.12))
 }
 :where(html.mc-light) .showcase-frame {
     border: 1px solid rgba(22, 9, 3, 0.099);
-    background: radial-gradient(ellipse 76% 255px at 50% 0,rgba(255, 91, 31, 0.067),transparent 95%),#fbf7ef
+    background: radial-gradient(ellipse 76% 255px at 50% 0,rgba(255, 91, 31, 0.067),transparent 95%),#ffffff
 }
 :where(html.mc-light) .showcase-frame::before {
     background: linear-gradient(90deg,transparent,rgba(255, 91, 31, 0.12) 50%,transparent)
 }
 :where(html.mc-light) .showcase-frame header p {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .showcase-cta {
     background: #ff5b1f;
@@ -230,24 +230,24 @@
     background: #ff5b1f
 }
 :where(html.mc-light) .showcase-viewport {
-    mask-image: linear-gradient(#f4ede0 80%,transparent)
+    mask-image: linear-gradient(#ffffff 80%,transparent)
 }
 :where(html.mc-light) .showcase-card > span:last-child:not(.poster) {
     background: linear-gradient(transparent,rgba(22, 9, 3, 0.44));
     color: #160903
 }
 :where(html.mc-light) .showcase-more {
-    background: #e6ddcd;
+    background: #f2f1ef;
     border: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .showcase-more:hover {
-    background: #dbd1c0
+    background: #e8e7e4
 }
 :where(html.mc-light) .showcase-preview-video {
-    background: #f4ede0
+    background: #ffffff
 }
 :where(html.mc-light) #popover {
-    background: #e6ddcd;
+    background: #f2f1ef;
     border: 1px solid rgba(22, 9, 3, 0.12);
     box-shadow: 0 12px 30px rgba(22, 9, 3, 0.213)
 }
@@ -261,14 +261,14 @@
     background: rgba(22, 9, 3, 0.064)
 }
 :where(html.mc-light) .menu-row small {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .menu-body legend {
     color: #160903
 }
 :where(html.mc-light) .option {
     border: 1px solid rgba(22, 9, 3, 0.12);
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .option[aria-pressed="true"] {
     border-color: #ff5b1f;
@@ -278,16 +278,16 @@
 :where(html.mc-light) .menu-search {
     color: #160903;
     border: 1px solid rgba(22, 9, 3, 0.12);
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .result-card {
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) .result-card .label {
     background: rgba(22, 9, 3, 0.395)
 }
 :where(html.mc-light) .vertical-modes {
-    background: #fbf7ef;
+    background: #ffffff;
     border: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .vertical-modes button {
@@ -296,64 +296,64 @@
 :where(html.mc-light) .workpage .composer {
     box-shadow: 0 8px 18px rgba(22, 9, 3, 0.08);
     border-color: rgba(22, 9, 3, 0.12);
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) .workpage .composer-frame {
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) .route-content .lead {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .app-route-tabs {
     border-bottom: 1px solid rgba(22, 9, 3, 0.085)
 }
 :where(html.mc-light) .app-route-tabs a {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .subtle-empty {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .subtle-empty svg {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .dialog-head {
     border-bottom: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) dialog {
-    background: #e6ddcd;
+    background: #f2f1ef;
     border: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) dialog::backdrop {
     background: rgba(22, 9, 3, 0.36)
 }
 :where(html.mc-light) .primary {
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .field input {
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) #notice {
     border: 1px solid rgba(22, 9, 3, 0.2);
     color: #160903;
-    background: #e6ddcd
+    background: #f2f1ef
 }
 @media (max-width: 640px) {
     :where(html.mc-light) .mobile-nav {
         border-top: 1px solid rgba(22, 9, 3, 0.12);
-        background: #fbf7ef
+        background: #ffffff
     }
     :where(html.mc-light) .mobile-nav a {
-        color: #4a3a2f
+        color: #403a36
     }
 }
 :where(html.mc-light) .template-search {
-    background: #fbf7ef;
+    background: #ffffff;
     border: 1px solid rgba(255, 91, 31, 0.6);
     border-top-color: rgba(255, 91, 31, 0.6);
     box-shadow: 0 -2px 27px rgba(255, 91, 31, 0.22)
 }
 :where(html.mc-light) .template-search button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .topic, :where(html.mc-light) .topic.control {
     background: rgba(22, 9, 3, 0.053);
@@ -367,19 +367,19 @@
     background-color: rgba(22, 9, 3, 0.116)
 }
 :where(html.mc-light) .viral-templates {
-    background: linear-gradient(rgba(255, 91, 31, 0.048), transparent 140px), #ece4d5;
+    background: linear-gradient(rgba(255, 91, 31, 0.048), transparent 140px), #f8f8f7;
     border: 1px solid rgba(255, 91, 31, 0.612);
     box-shadow: inset 0 7px 22px rgba(255, 91, 31, 0.3)
 }
 :where(html.mc-light) .library-view .select-pills button[aria-pressed="true"] {
-    background: #dbd1c0;
+    background: #e8e7e4;
     box-shadow: inset 0 0 8px rgba(22, 9, 3, 0.08)
 }
 :where(html.mc-light) .library-filters button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .library-filters button[aria-pressed="true"] {
-    background: #e6ddcd;
+    background: #f2f1ef;
     color: #160903
 }
 :where(html.mc-light) .library-filters button:hover {
@@ -389,17 +389,17 @@
     color: #160903
 }
 :where(html.mc-light) .library-empty svg:first-child {
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .library-empty p {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .white-pill {
     background: #160903;
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .white-pill svg:first-child {
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .director-hero {
     background: radial-gradient(ellipse 58% 75% at 51% 1%,rgba(255, 91, 31, 0.12) 0%,rgba(255, 91, 31, 0.12) 30%,rgba(255, 91, 31, 0.12) 67%,transparent 100%),radial-gradient(ellipse at 50% 38%,rgba(255, 91, 31, 0.12) 0%,rgba(255, 91, 31, 0.12) 55%,transparent 78%)
@@ -412,43 +412,43 @@
 }
 :where(html.mc-light) .director-card {
     color: #160903;
-    background: radial-gradient(ellipse at 25% 45%,rgba(255, 91, 31, 0.12),transparent 68%),#f4ede0
+    background: radial-gradient(ellipse at 25% 45%,rgba(255, 91, 31, 0.12),transparent 68%),#ffffff
 }
 :where(html.mc-light) .director-card:first-child {
-    background: radial-gradient(ellipse at 37% 30%,rgba(255, 91, 31, 0.12),transparent 72%),#ece4d5
+    background: radial-gradient(ellipse at 37% 30%,rgba(255, 91, 31, 0.12),transparent 72%),#f8f8f7
 }
 :where(html.mc-light) .director-card > span {
     color: #d6440e;
     border: 1px solid rgba(255, 91, 31, 0.694);
-    background: radial-gradient(ellipse at 80% 100%,rgba(255, 91, 31, 0.12) 2%,rgba(255, 91, 31, 0.12) 48%,transparent 83%),#ece4d5
+    background: radial-gradient(ellipse at 80% 100%,rgba(255, 91, 31, 0.12) 2%,rgba(255, 91, 31, 0.12) 48%,transparent 83%),#f8f8f7
 }
 :where(html.mc-light) .director-card small {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .director-empty {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .director-empty svg {
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .dr-import {
     border-color: rgba(22, 9, 3, 0.134);
-    background: #ece4d5
+    background: #f8f8f7
 }
 :where(html.mc-light) .dr-import::backdrop {
-    background: #f4ede0
+    background: #ffffff
 }
 :where(html.mc-light) .dr-import-head {
     border-bottom: 1px solid rgba(22, 9, 3, 0.099)
 }
 :where(html.mc-light) .dr-import-head > button:not(.ic) {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-import-head > i {
     background: rgba(22, 9, 3, 0.109)
 }
 :where(html.mc-light) .dr-import-filters button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-import-filters button[aria-pressed=true] {
     color: #160903;
@@ -475,13 +475,13 @@
     border: 1px dashed rgba(22, 9, 3, 0.2)
 }
 :where(html.mc-light) .import-drop small {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .generation-choice small {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .pricing-dialog {
-    background: #fbf7ef;
+    background: #ffffff;
     border-color: rgba(22, 9, 3, 0.113)
 }
 :where(html.mc-light) .pricing-dialog::backdrop {
@@ -489,17 +489,17 @@
 }
 :where(html.mc-light) .pricing-status {
     border-bottom: 1px solid rgba(22, 9, 3, 0.064);
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .pricing-head p {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .pricing-cycle {
     border: 1px solid rgba(22, 9, 3, 0.124);
     background: rgba(22, 9, 3, 0.039)
 }
 :where(html.mc-light) .pricing-cycle button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .pricing-cycle button[aria-pressed=true] {
     background: rgba(22, 9, 3, 0.113);
@@ -513,7 +513,7 @@
     background: rgba(22, 9, 3, 0.028)
 }
 :where(html.mc-light) .pricing-featured {
-    background: linear-gradient(180deg,rgba(255, 91, 31, 0.12) 0,#e6ddcd 23%,#e6ddcd 80%);
+    background: linear-gradient(180deg,rgba(255, 91, 31, 0.12) 0,#f2f1ef 23%,#f2f1ef 80%);
     border-color: #ff5b1f
 }
 :where(html.mc-light) .pricing-ribbon {
@@ -525,10 +525,10 @@
     background: rgba(255, 91, 31, 0.18)
 }
 :where(html.mc-light) .pricing-cost span {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .pricing-credits {
-    color: #4a3a2f;
+    color: #403a36;
     background: rgba(22, 9, 3, 0.046)
 }
 :where(html.mc-light) .pricing-credits button[aria-pressed=true] {
@@ -537,7 +537,7 @@
 }
 :where(html.mc-light) .pricing-buy {
     background: #160903;
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .pricing-featured .pricing-buy {
     background: #ff5b1f;
@@ -553,17 +553,17 @@
     border-top: 1px solid rgba(22, 9, 3, 0.081)
 }
 :where(html.mc-light) .pricing-offers summary {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .pricing-offers p, :where(html.mc-light) .pricing-offers li {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .pricing-packs {
     background: rgba(22, 9, 3, 0.035);
     border: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .pricing-packs p {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .pricing-pack-grid button {
     border: 1px solid rgba(22, 9, 3, 0.145);
@@ -577,26 +577,26 @@
     background: rgba(255, 91, 31, 0.145)
 }
 :where(html.mc-light) .pricing-pack-grid button > del {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .pricing-pack-summary button {
     border: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .pricing-pack-summary button:first-of-type {
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .pricing-disclosure {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .library-batch > span {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .library-pick-card::after {
     border: 1px solid rgba(22, 9, 3, 0.413);
     background: rgba(22, 9, 3, 0.351)
 }
 :where(html.mc-light) .marketing-ad {
-    background: radial-gradient(ellipse at right bottom,rgba(255, 91, 31, 0.12) 1%,rgba(255, 91, 31, 0.12) 23%,transparent 49%),#fbf7ef;
+    background: radial-gradient(ellipse at right bottom,rgba(255, 91, 31, 0.12) 1%,rgba(255, 91, 31, 0.12) 23%,transparent 49%),#ffffff;
     border: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .marketing-tool {
@@ -617,7 +617,7 @@
     0 4px 12px -3px rgba(22, 9, 3, 0.2)
 }
 :where(html.mc-light) .model-search-box {
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) .model-search-box > svg {
     color: rgba(22, 9, 3, 0.468)
@@ -646,7 +646,7 @@
     border-left: 1px solid rgba(22, 9, 3, 0.108)
 }
 :where(html.mc-light) .model-empty {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) #popover .model-tag, :where(html.mc-light) #popover .model-choice-heading .model-tag {
     background: rgba(22, 9, 3, 0.072);
@@ -694,7 +694,7 @@
     color: rgba(22, 9, 3, 0.36)
 }
 :where(html.mc-light) #popover .model-setting-switch {
-    background: #dbd1c0
+    background: #e8e7e4
 }
 :where(html.mc-light) .model-setting-switch i {
     background: #160903
@@ -708,131 +708,131 @@
     color: #160903
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-elevenlabs-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' fill-rule='evenodd' d='M20 4a8 8 0 018 8v8a8 8 0 01-8 8h-8a8 8 0 01-8-8v-8a8 8 0 018-8zm-9.5 5v14h3.626V9zm7.374 0v14H21.5V9z' clip-rule='evenodd'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' fill-rule='evenodd' d='M20 4a8 8 0 018 8v8a8 8 0 01-8 8h-8a8 8 0 01-8-8v-8a8 8 0 018-8zm-9.5 5v14h3.626V9zm7.374 0v14H21.5V9z' clip-rule='evenodd'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-flux-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#f4ede0'%3E%3Cpath d='M29 25.56h-2.818L15.346 10.52 7.192 23.264h9.713l1.656 2.295H3L15.235 6.441z'/%3E%3Cpath d='M23.788 25.56h-2.924l-6.895-8.742 1.301-2.058zm-9.584-5.73.439.613h-2.988l1.406-2.198zm11.341-4.97.44.612h-2.989l1.407-2.198z'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#ffffff'%3E%3Cpath d='M29 25.56h-2.818L15.346 10.52 7.192 23.264h9.713l1.656 2.295H3L15.235 6.441z'/%3E%3Cpath d='M23.788 25.56h-2.924l-6.895-8.742 1.301-2.058zm-9.584-5.73.439.613h-2.988l1.406-2.198zm11.341-4.97.44.612h-2.989l1.407-2.198z'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-gemini-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' fill-rule='evenodd' d='M23.833 14.94a12.9 12.9 0 01-4.045-2.728 12.83 12.83 0 01-3.344-5.866.457.457 0 00-.887 0 12.85 12.85 0 01-3.344 5.866 12.9 12.9 0 01-4.046 2.729q-.887.38-1.82.616a.456.456 0 000 .886q.932.235 1.82.616c1.51.643 2.883 1.57 4.046 2.728a12.83 12.83 0 013.344 5.867.456.456 0 00.887 0q.233-.933.615-1.82a12.9 12.9 0 012.729-4.047 12.83 12.83 0 015.866-3.343.457.457 0 000-.887 12 12 0 01-1.82-.616' clip-rule='evenodd'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' fill-rule='evenodd' d='M23.833 14.94a12.9 12.9 0 01-4.045-2.728 12.83 12.83 0 01-3.344-5.866.457.457 0 00-.887 0 12.85 12.85 0 01-3.344 5.866 12.9 12.9 0 01-4.046 2.729q-.887.38-1.82.616a.456.456 0 000 .886q.932.235 1.82.616c1.51.643 2.883 1.57 4.046 2.728a12.83 12.83 0 013.344 5.867.456.456 0 00.887 0q.233-.933.615-1.82a12.9 12.9 0 012.729-4.047 12.83 12.83 0 015.866-3.343.457.457 0 000-.887 12 12 0 01-1.82-.616' clip-rule='evenodd'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-google-veo-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#f4ede0'%3E%3Cpath d='M19.438 13.594c.754 1.608.736 3.17-.426 4.67-.782 1.007-1.902 1.395-3.13 1.428-2.666 0-5.16-1.25-6.56-3.556a7.48 7.48 0 01-.631-6.386c.627-1.718 1.438-2.818 3.217-4.062a11.1 11.1 0 00-4.46 3.302c-3.495 4.312-3.215 10.723.628 14.714C10.056 25.762 13.118 27.002 16 27c4.036 0 7.233-3.264 7.233-7.299 0-2.794-1.293-4.87-3.796-6.107'/%3E%3Cpath d='M12.563 18.406c-.755-1.608-.737-3.17.425-4.67.782-1.007 1.902-1.395 3.13-1.428 2.666 0 5.16 1.25 6.56 3.556a7.48 7.48 0 01.631 6.386c-.628 1.718-1.438 2.817-3.217 4.063a11.1 11.1 0 004.46-3.303c3.495-4.312 3.215-10.723-.628-14.714C21.944 6.238 18.882 4.998 16 5c-4.036 0-7.233 3.264-7.233 7.299 0 2.794 1.293 4.87 3.796 6.107'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#ffffff'%3E%3Cpath d='M19.438 13.594c.754 1.608.736 3.17-.426 4.67-.782 1.007-1.902 1.395-3.13 1.428-2.666 0-5.16-1.25-6.56-3.556a7.48 7.48 0 01-.631-6.386c.627-1.718 1.438-2.818 3.217-4.062a11.1 11.1 0 00-4.46 3.302c-3.495 4.312-3.215 10.723.628 14.714C10.056 25.762 13.118 27.002 16 27c4.036 0 7.233-3.264 7.233-7.299 0-2.794-1.293-4.87-3.796-6.107'/%3E%3Cpath d='M12.563 18.406c-.755-1.608-.737-3.17.425-4.67.782-1.007 1.902-1.395 3.13-1.428 2.666 0 5.16 1.25 6.56 3.556a7.48 7.48 0 01.631 6.386c-.628 1.718-1.438 2.817-3.217 4.063a11.1 11.1 0 004.46-3.303c3.495-4.312 3.215-10.723-.628-14.714C21.944 6.238 18.882 4.998 16 5c-4.036 0-7.233 3.264-7.233 7.299 0 2.794 1.293 4.87 3.796 6.107'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-hailuo-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='M27 16c0-6.074-4.95-11.015-11.028-11C9.94 5.015 5.015 9.94 5 15.972 4.985 22.05 9.925 27 16 27h7.228a3.766 3.766 0 003.765-3.766v-6.867Q27 16.184 27 16m-16.657 6.11c-1.751-1.495-2.83-3.886-2.78-6.325q.005-.256.027-.512l.001-.01c.253-2.91 2.132-5.624 4.767-6.884 2.634-1.26 5.926-1.02 8.35.609 2.424 1.628 3.89 4.586 3.718 7.501a10.4 10.4 0 01-.301 1.892c-.061.247-.135.502-.31.687s-.48.27-.688.123c-.198-.141-.227-.418-.244-.66-.136-1.956-.659-3.974-1.982-5.422a6.08 6.08 0 00-3.892-1.927 6.3 6.3 0 00-4.196 1.147c-1.007.722-1.799 1.755-2.181 2.934-.383 1.178-.343 2.499.16 3.632a4.8 4.8 0 001.742 2.053c1.344.883 3.185 1.008 4.582.21 1.398-.797 2.233-2.527 1.877-4.096-.356-1.57-1.947-2.793-3.547-2.628-.245.025-.594-.001-.603-.247-.007-.19.221-.29.408-.323 1.624-.292 3.363.533 4.254 1.921.891 1.389.936 3.25.209 4.73s-2.172 2.563-3.774 2.953c-2.16.527-4.117-.096-5.595-1.358z'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='M27 16c0-6.074-4.95-11.015-11.028-11C9.94 5.015 5.015 9.94 5 15.972 4.985 22.05 9.925 27 16 27h7.228a3.766 3.766 0 003.765-3.766v-6.867Q27 16.184 27 16m-16.657 6.11c-1.751-1.495-2.83-3.886-2.78-6.325q.005-.256.027-.512l.001-.01c.253-2.91 2.132-5.624 4.767-6.884 2.634-1.26 5.926-1.02 8.35.609 2.424 1.628 3.89 4.586 3.718 7.501a10.4 10.4 0 01-.301 1.892c-.061.247-.135.502-.31.687s-.48.27-.688.123c-.198-.141-.227-.418-.244-.66-.136-1.956-.659-3.974-1.982-5.422a6.08 6.08 0 00-3.892-1.927 6.3 6.3 0 00-4.196 1.147c-1.007.722-1.799 1.755-2.181 2.934-.383 1.178-.343 2.499.16 3.632a4.8 4.8 0 001.742 2.053c1.344.883 3.185 1.008 4.582.21 1.398-.797 2.233-2.527 1.877-4.096-.356-1.57-1.947-2.793-3.547-2.628-.245.025-.594-.001-.603-.247-.007-.19.221-.29.408-.323 1.624-.292 3.363.533 4.254 1.921.891 1.389.936 3.25.209 4.73s-2.172 2.563-3.774 2.953c-2.16.527-4.117-.096-5.595-1.358z'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-happyhorse-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#f4ede0'%3E%3Cpath d='M9.902 5c.497.052.79.16 1.252.348q.143-.033.288-.059a4.406 4.406 0 014.793 2.504c.33.726.487 1.991.633 2.816l.629 3.568c.78.193 1.617.258 2.388.495.202.062.419.186.6.293a2.27 2.27 0 011.695-1.148 2.293 2.293 0 012.55 1.828c.034.178.043.383.068.565.11.794.49 1.395 1.117 1.878-.4.298-.802.465-1.312.429a1.86 1.86 0 01-1.622-1.2c-.168-.442-.157-.804-.53-1.205-.404-.435-.788-.559-1.358-.595.238.337.391.585.504.992a2.7 2.7 0 01-.288 2.111c-.145.24-.317.436-.461.692a2.9 2.9 0 00-.322 1.969c.051.267.144.533.221.795.13.44.274.88.397 1.323-.743.366-1.743.67-2.545.856-.139-.373-.396-.904-.562-1.277-.312-.7-.624-1.416-.945-2.11.563-.11.785-.22 1.234-.57-.786.158-1.224-.005-1.944-.26l-.996-.357c-.61-.203-1.227-.454-1.838-.649-.806.518-1.65 1.05-2.443 1.582l.37 1.313c.203.721.46 1.303-.251 1.849a9 9 0 01-1.17-.492c-.3-.933-.574-1.878-.872-2.812-.08-.252-.165-.5-.113-.767.035-.169.112-.327.225-.458.163-.185 1.367-.977 1.638-1.153-.804-.305-1.661-.591-2.476-.887-.16.542-.307 1.479-.536 1.953-.105.217-.253.41-.436.567-.43.368-.856.434-1.399.395.297-1.4.731-2.825 1.066-4.219.099-.412.624-.817 1.053-.732.568.112 1.228.327 1.778.527.338-1.04.712-2.098 1.064-3.136l.416-1.227c.073-.214.147-.433.224-.645.052-.146.246-.274.355-.4.397-.46.565-.883.691-1.458l-.104.2c-.326.595-.565.753-1.17 1.005-.814.339-1.618.73-2.441 1.046-.197.075-.533-.01-.704-.117a.93.93 0 01-.419-.601c-.028-.143-.023-.394.044-.519.195-.357.484-.75.715-1.09l1.56-2.292c-.104-.475-.225-.989-.31-1.464'/%3E%3Cpath d='M7.424 22.238c.387.026.75.354 1.076.564q.611.395 1.266.713a13.44 13.44 0 006.335 1.378 13.4 13.4 0 006.63-1.96c.332-.202.643-.435.974-.63.085-.05.291-.067.395-.056a.756.756 0 01.663.836c-.045.413-.593.781-.912 1.045a12.935 12.935 0 01-15.818.343c-.397-.293-.937-.707-1.251-1.089-.24-.29-.065-.906.286-1.05.154-.062.186-.076.356-.094'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#ffffff'%3E%3Cpath d='M9.902 5c.497.052.79.16 1.252.348q.143-.033.288-.059a4.406 4.406 0 014.793 2.504c.33.726.487 1.991.633 2.816l.629 3.568c.78.193 1.617.258 2.388.495.202.062.419.186.6.293a2.27 2.27 0 011.695-1.148 2.293 2.293 0 012.55 1.828c.034.178.043.383.068.565.11.794.49 1.395 1.117 1.878-.4.298-.802.465-1.312.429a1.86 1.86 0 01-1.622-1.2c-.168-.442-.157-.804-.53-1.205-.404-.435-.788-.559-1.358-.595.238.337.391.585.504.992a2.7 2.7 0 01-.288 2.111c-.145.24-.317.436-.461.692a2.9 2.9 0 00-.322 1.969c.051.267.144.533.221.795.13.44.274.88.397 1.323-.743.366-1.743.67-2.545.856-.139-.373-.396-.904-.562-1.277-.312-.7-.624-1.416-.945-2.11.563-.11.785-.22 1.234-.57-.786.158-1.224-.005-1.944-.26l-.996-.357c-.61-.203-1.227-.454-1.838-.649-.806.518-1.65 1.05-2.443 1.582l.37 1.313c.203.721.46 1.303-.251 1.849a9 9 0 01-1.17-.492c-.3-.933-.574-1.878-.872-2.812-.08-.252-.165-.5-.113-.767.035-.169.112-.327.225-.458.163-.185 1.367-.977 1.638-1.153-.804-.305-1.661-.591-2.476-.887-.16.542-.307 1.479-.536 1.953-.105.217-.253.41-.436.567-.43.368-.856.434-1.399.395.297-1.4.731-2.825 1.066-4.219.099-.412.624-.817 1.053-.732.568.112 1.228.327 1.778.527.338-1.04.712-2.098 1.064-3.136l.416-1.227c.073-.214.147-.433.224-.645.052-.146.246-.274.355-.4.397-.46.565-.883.691-1.458l-.104.2c-.326.595-.565.753-1.17 1.005-.814.339-1.618.73-2.441 1.046-.197.075-.533-.01-.704-.117a.93.93 0 01-.419-.601c-.028-.143-.023-.394.044-.519.195-.357.484-.75.715-1.09l1.56-2.292c-.104-.475-.225-.989-.31-1.464'/%3E%3Cpath d='M7.424 22.238c.387.026.75.354 1.076.564q.611.395 1.266.713a13.44 13.44 0 006.335 1.378 13.4 13.4 0 006.63-1.96c.332-.202.643-.435.974-.63.085-.05.291-.067.395-.056a.756.756 0 01.663.836c-.045.413-.593.781-.912 1.045a12.935 12.935 0 01-15.818.343c-.397-.293-.937-.707-1.251-1.089-.24-.29-.065-.906.286-1.05.154-.062.186-.076.356-.094'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-ideogram-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='M18.87 4.232a6.64 6.64 0 015.661 2.753c.442.613.771 1.298.982 2.021q.3.106.579.266.045.027.088.057.226.14.431.312l.203.185.002.003a3.5 3.5 0 01-.11 5.055 3.5 3.5 0 011.128 2.337 3.5 3.5 0 01-1.39 3.038 3.498 3.498 0 01-4.263 5.164 3.5 3.5 0 01-2.041 2.116 3.5 3.5 0 01-4.017-1.105 4.2 4.2 0 01-1.824.413h-.93a.92.92 0 110-1.842h.93a2.385 2.385 0 000-4.77H6.91a.92.92 0 110-1.842h7.39l.244-.012a2.385 2.385 0 00.283-4.7 2.5 2.5 0 00-.527-.08H6.91a.92.92 0 010-1.843h7.39l.244-.012A2.385 2.385 0 0014.3 6.99h-.93a.922.922 0 010-1.843h.93c.417 0 .819.061 1.199.174a6.63 6.63 0 013.372-1.09m-4.903 17.52a.92.92 0 110 1.841h-3.81a.922.922 0 110-1.842zm.01-6.659a.921.921 0 010 1.843H4.92a.921.921 0 010-1.843zm6.864-2.79a1.658 1.658 0 00-2.623-1.348 4.24 4.24 0 01-1.303 1.738 4.22 4.22 0 011.508 2.39q.346-.088.707-.105a3.5 3.5 0 013.589 2.826l.035.135c.2.664.795 1.137 1.491 1.177l.033.003q.202.008.399-.033l.15-.038a1.659 1.659 0 00-.485-3.243.922.922 0 01-.095-1.838l.095-.005.125-.004a1.658 1.658 0 001.047-2.826 1.66 1.66 0 00-.905-.456q-.039-.007-.078-.018a1.66 1.66 0 00-1.834 1.429l-.013.216-.005.094a.921.921 0 01-1.838-.094m-6.874-3.879a.92.92 0 110 1.843h-3.81a.922.922 0 010-1.843zm4.98-2.351a4.8 4.8 0 00-1.619.354 4.2 4.2 0 011.167 2.445 3.5 3.5 0 012.208.277c.407.197.763.468 1.058.79a3.5 3.5 0 011.758-1.036 4.8 4.8 0 00-1.788-2.079l-.221-.133a4.8 4.8 0 00-2.563-.618m-.422 16.547a4.2 4.2 0 01-.954 2.674 1.659 1.659 0 002.91-1.45.92.92 0 011.66-.742 1.658 1.658 0 102.484-2.149 3.5 3.5 0 01-.487.005 1 1 0 01-.112-.014 3.5 3.5 0 01-3.114-2.779 1.656 1.656 0 00-2.446-1.131q-.003 0-.005.003l-.074.047a4.23 4.23 0 01-1.456 2.23 4.22 4.22 0 011.594 3.306'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='M18.87 4.232a6.64 6.64 0 015.661 2.753c.442.613.771 1.298.982 2.021q.3.106.579.266.045.027.088.057.226.14.431.312l.203.185.002.003a3.5 3.5 0 01-.11 5.055 3.5 3.5 0 011.128 2.337 3.5 3.5 0 01-1.39 3.038 3.498 3.498 0 01-4.263 5.164 3.5 3.5 0 01-2.041 2.116 3.5 3.5 0 01-4.017-1.105 4.2 4.2 0 01-1.824.413h-.93a.92.92 0 110-1.842h.93a2.385 2.385 0 000-4.77H6.91a.92.92 0 110-1.842h7.39l.244-.012a2.385 2.385 0 00.283-4.7 2.5 2.5 0 00-.527-.08H6.91a.92.92 0 010-1.843h7.39l.244-.012A2.385 2.385 0 0014.3 6.99h-.93a.922.922 0 010-1.843h.93c.417 0 .819.061 1.199.174a6.63 6.63 0 013.372-1.09m-4.903 17.52a.92.92 0 110 1.841h-3.81a.922.922 0 110-1.842zm.01-6.659a.921.921 0 010 1.843H4.92a.921.921 0 010-1.843zm6.864-2.79a1.658 1.658 0 00-2.623-1.348 4.24 4.24 0 01-1.303 1.738 4.22 4.22 0 011.508 2.39q.346-.088.707-.105a3.5 3.5 0 013.589 2.826l.035.135c.2.664.795 1.137 1.491 1.177l.033.003q.202.008.399-.033l.15-.038a1.659 1.659 0 00-.485-3.243.922.922 0 01-.095-1.838l.095-.005.125-.004a1.658 1.658 0 001.047-2.826 1.66 1.66 0 00-.905-.456q-.039-.007-.078-.018a1.66 1.66 0 00-1.834 1.429l-.013.216-.005.094a.921.921 0 01-1.838-.094m-6.874-3.879a.92.92 0 110 1.843h-3.81a.922.922 0 010-1.843zm4.98-2.351a4.8 4.8 0 00-1.619.354 4.2 4.2 0 011.167 2.445 3.5 3.5 0 012.208.277c.407.197.763.468 1.058.79a3.5 3.5 0 011.758-1.036 4.8 4.8 0 00-1.788-2.079l-.221-.133a4.8 4.8 0 00-2.563-.618m-.422 16.547a4.2 4.2 0 01-.954 2.674 1.659 1.659 0 002.91-1.45.92.92 0 011.66-.742 1.658 1.658 0 102.484-2.149 3.5 3.5 0 01-.487.005 1 1 0 01-.112-.014 3.5 3.5 0 01-3.114-2.779 1.656 1.656 0 00-2.446-1.131q-.003 0-.005.003l-.074.047a4.23 4.23 0 01-1.456 2.23 4.22 4.22 0 011.594 3.306'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-kling-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' fill-rule='evenodd' d='m23.818 8.157.076.074.003-.002c1.467 1.45 1.046 4.366-1.081 7.67L27 20.022l-.18.345a12.3 12.3 0 01-2.808 3.57 12.3 12.3 0 01-5.332 2.738l-.072.017-.103.024-.074.016-.163.035-.136.027-.101.019-.33.06-.093.013-.07.008q-.149.02-.296.037c-1.65.183-3.32 0-4.888-.534a11.2 11.2 0 01-4.177-2.555l-.07-.066c-1.47-1.45-1.053-4.368 1.077-7.675L5 11.98l.18-.345a12.2 12.2 0 012.81-3.568 12.4 12.4 0 015.986-2.877c.1-.02.214-.04.324-.058a11.3 11.3 0 015.124.398 11.14 11.14 0 014.394 2.628m-1.414.177h-.005l.005.002c-1.422-.433-3.678.267-6.063 1.815 1.814-.498 3.57-.24 4.703.878 1.075 1.06 1.369 2.67.962 4.36q-.028.136-.072.275c1.947-2.901 2.57-5.615 1.337-6.827a1 1 0 00-.065-.062l-.01-.008-.013-.012-.04-.031-.056-.042-.03-.02a2.1 2.1 0 00-.653-.328m-.976 6.52c-.251 1.475-1.08 2.966-2.334 4.2-1.251 1.236-2.768 2.052-4.267 2.301-1.403.234-2.613-.07-3.407-.85-.79-.78-1.1-1.967-.863-3.357.251-1.473 1.077-2.964 2.326-4.197q0 .002.007-.008l.005-.007c1.253-1.227 2.763-2.04 4.26-2.287 1.402-.234 2.61.07 3.406.85.791.78 1.1 1.97.863 3.356h.004M8.712 8.863a11.1 11.1 0 00-2.378 2.917l-.007.002 3.63 3.567q.444-.615.95-1.217l.364-.423.047-.053.173-.19c.005-.005.01-.014.01-.014l.031-.035.017-.02.09-.097q.067-.077.14-.15c0-.006.007-.013.007-.013l.078-.083.055-.057q.004-.006.005-.005.006-.005.005-.006l.01-.013.01-.012a.1.1 0 00.024-.023l.013-.014.097-.097q.024-.03.057-.061l.03-.03.018-.02.056-.054.108-.105.035-.038.04-.042a24 24 0 012.487-2.137l.115-.082v-.001h.002l.115-.085q.194-.142.389-.278l.417-.276c1.885-1.238 3.732-1.982 5.24-2.129a10.16 10.16 0 00-7.025-1.25c-.066.01-.123.022-.18.033l-.034.007q-.795.162-1.558.43a11.3 11.3 0 00-3.683 2.154m.2 14.456q.302.226.689.345h-.005c1.43.43 3.678-.272 6.054-1.816-1.812.496-3.563.238-4.697-.88-1.07-1.055-1.364-2.67-.959-4.36q.03-.136.071-.275C8.12 19.234 7.498 21.947 8.73 23.16a2 2 0 00.183.158m16.752-3.095v.001a11.2 11.2 0 01-2.377 2.915 11.3 11.3 0 01-5.014 2.533l-.023.006-.062.014q-.105.027-.212.046-.07.015-.143.026-.15.028-.302.05l-.084.013-.096.012q-.114.016-.235.029a10.17 10.17 0 01-6.306-1.355c1.452-.141 3.219-.84 5.031-1.993l.104-.067.103-.067.141-.093.273-.183q.197-.136.389-.279.12-.082.234-.168a24 24 0 002.487-2.137l.053-.056.021-.024q.058-.053.108-.104l.055-.054s.014-.014.016-.02a.2.2 0 00.03-.03l.062-.06.049-.05.06-.063a.1.1 0 01.024-.022l.011-.012.01-.012s.007-.008.012-.01l.02-.02.019-.02.018-.019q-.03.031-.057.066l.044-.046.001-.002.093-.095s0-.007.007-.007q.063-.067.123-.134l.081-.09a.1.1 0 00.026-.027l.046-.055.011-.013q.084-.09.165-.18l.056-.063.269-.313.108-.127.034-.04q.064-.081.128-.156l.105-.13q.345-.432.67-.877zm0 0q0-.004.004-.006v.011l-.004-.004h.001z' clip-rule='evenodd'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' fill-rule='evenodd' d='m23.818 8.157.076.074.003-.002c1.467 1.45 1.046 4.366-1.081 7.67L27 20.022l-.18.345a12.3 12.3 0 01-2.808 3.57 12.3 12.3 0 01-5.332 2.738l-.072.017-.103.024-.074.016-.163.035-.136.027-.101.019-.33.06-.093.013-.07.008q-.149.02-.296.037c-1.65.183-3.32 0-4.888-.534a11.2 11.2 0 01-4.177-2.555l-.07-.066c-1.47-1.45-1.053-4.368 1.077-7.675L5 11.98l.18-.345a12.2 12.2 0 012.81-3.568 12.4 12.4 0 015.986-2.877c.1-.02.214-.04.324-.058a11.3 11.3 0 015.124.398 11.14 11.14 0 014.394 2.628m-1.414.177h-.005l.005.002c-1.422-.433-3.678.267-6.063 1.815 1.814-.498 3.57-.24 4.703.878 1.075 1.06 1.369 2.67.962 4.36q-.028.136-.072.275c1.947-2.901 2.57-5.615 1.337-6.827a1 1 0 00-.065-.062l-.01-.008-.013-.012-.04-.031-.056-.042-.03-.02a2.1 2.1 0 00-.653-.328m-.976 6.52c-.251 1.475-1.08 2.966-2.334 4.2-1.251 1.236-2.768 2.052-4.267 2.301-1.403.234-2.613-.07-3.407-.85-.79-.78-1.1-1.967-.863-3.357.251-1.473 1.077-2.964 2.326-4.197q0 .002.007-.008l.005-.007c1.253-1.227 2.763-2.04 4.26-2.287 1.402-.234 2.61.07 3.406.85.791.78 1.1 1.97.863 3.356h.004M8.712 8.863a11.1 11.1 0 00-2.378 2.917l-.007.002 3.63 3.567q.444-.615.95-1.217l.364-.423.047-.053.173-.19c.005-.005.01-.014.01-.014l.031-.035.017-.02.09-.097q.067-.077.14-.15c0-.006.007-.013.007-.013l.078-.083.055-.057q.004-.006.005-.005.006-.005.005-.006l.01-.013.01-.012a.1.1 0 00.024-.023l.013-.014.097-.097q.024-.03.057-.061l.03-.03.018-.02.056-.054.108-.105.035-.038.04-.042a24 24 0 012.487-2.137l.115-.082v-.001h.002l.115-.085q.194-.142.389-.278l.417-.276c1.885-1.238 3.732-1.982 5.24-2.129a10.16 10.16 0 00-7.025-1.25c-.066.01-.123.022-.18.033l-.034.007q-.795.162-1.558.43a11.3 11.3 0 00-3.683 2.154m.2 14.456q.302.226.689.345h-.005c1.43.43 3.678-.272 6.054-1.816-1.812.496-3.563.238-4.697-.88-1.07-1.055-1.364-2.67-.959-4.36q.03-.136.071-.275C8.12 19.234 7.498 21.947 8.73 23.16a2 2 0 00.183.158m16.752-3.095v.001a11.2 11.2 0 01-2.377 2.915 11.3 11.3 0 01-5.014 2.533l-.023.006-.062.014q-.105.027-.212.046-.07.015-.143.026-.15.028-.302.05l-.084.013-.096.012q-.114.016-.235.029a10.17 10.17 0 01-6.306-1.355c1.452-.141 3.219-.84 5.031-1.993l.104-.067.103-.067.141-.093.273-.183q.197-.136.389-.279.12-.082.234-.168a24 24 0 002.487-2.137l.053-.056.021-.024q.058-.053.108-.104l.055-.054s.014-.014.016-.02a.2.2 0 00.03-.03l.062-.06.049-.05.06-.063a.1.1 0 01.024-.022l.011-.012.01-.012s.007-.008.012-.01l.02-.02.019-.02.018-.019q-.03.031-.057.066l.044-.046.001-.002.093-.095s0-.007.007-.007q.063-.067.123-.134l.081-.09a.1.1 0 00.026-.027l.046-.055.011-.013q.084-.09.165-.18l.056-.063.269-.313.108-.127.034-.04q.064-.081.128-.156l.105-.13q.345-.432.67-.877zm0 0q0-.004.004-.006v.011l-.004-.004h.001z' clip-rule='evenodd'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-magi-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' fill-rule='evenodd' d='M7.905 5.11c-.213.436-.213 1.005-.213 2.144v1.574c0 1.738 0 2.607.383 3.336.382.729 1.085 1.199 2.49 2.139l11.523 7.707c.409.274.656.745.656 1.25 0 .82-.64 1.486-1.428 1.486H10.684c-.789 0-1.428-.665-1.428-1.486 0-.505.247-.976.656-1.25l2.896-1.937c.46-.308.691-.462.691-.684s-.23-.376-.691-.684l-1.03-.689c-.412-.276-.62-.414-.851-.413-.232.001-.434.14-.838.417-.983.674-1.713 1.241-2.014 1.816-.383.729-.383 1.598-.383 3.336v1.574c0 1.139 0 1.708.213 2.143.188.383.487.694.855.89.418.221.965.221 2.06.221h10.36c1.095 0 1.642 0 2.06-.222.368-.195.667-.506.855-.889.213-.435.213-1.004.213-2.143v-1.574c0-1.738 0-2.607-.383-3.336-.382-.73-1.085-1.199-2.49-2.139L9.912 9.99a1.5 1.5 0 01-.656-1.25c0-.82.64-1.485 1.428-1.485h10.632c.789 0 1.428.665 1.428 1.486 0 .505-.247.976-.656 1.25l-2.896 1.937c-.46.308-.691.462-.691.684s.23.376.69.684l1.03.688c.413.277.62.415.852.414s.434-.14.837-.417c.984-.675 1.714-1.241 2.015-1.816.383-.729.383-1.598.383-3.336V7.254c0-1.139 0-1.708-.213-2.143a2 2 0 00-.855-.89c-.392-.207-.897-.22-1.861-.221H10.82c-1.095 0-1.642 0-2.06.222a2 2 0 00-.855.889' clip-rule='evenodd'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' fill-rule='evenodd' d='M7.905 5.11c-.213.436-.213 1.005-.213 2.144v1.574c0 1.738 0 2.607.383 3.336.382.729 1.085 1.199 2.49 2.139l11.523 7.707c.409.274.656.745.656 1.25 0 .82-.64 1.486-1.428 1.486H10.684c-.789 0-1.428-.665-1.428-1.486 0-.505.247-.976.656-1.25l2.896-1.937c.46-.308.691-.462.691-.684s-.23-.376-.691-.684l-1.03-.689c-.412-.276-.62-.414-.851-.413-.232.001-.434.14-.838.417-.983.674-1.713 1.241-2.014 1.816-.383.729-.383 1.598-.383 3.336v1.574c0 1.139 0 1.708.213 2.143.188.383.487.694.855.89.418.221.965.221 2.06.221h10.36c1.095 0 1.642 0 2.06-.222.368-.195.667-.506.855-.889.213-.435.213-1.004.213-2.143v-1.574c0-1.738 0-2.607-.383-3.336-.382-.73-1.085-1.199-2.49-2.139L9.912 9.99a1.5 1.5 0 01-.656-1.25c0-.82.64-1.485 1.428-1.485h10.632c.789 0 1.428.665 1.428 1.486 0 .505-.247.976-.656 1.25l-2.896 1.937c-.46.308-.691.462-.691.684s.23.376.69.684l1.03.688c.413.277.62.415.852.414s.434-.14.837-.417c.984-.675 1.714-1.241 2.015-1.816.383-.729.383-1.598.383-3.336V7.254c0-1.139 0-1.708-.213-2.143a2 2 0 00-.855-.89c-.392-.207-.897-.22-1.861-.221H10.82c-1.095 0-1.642 0-2.06.222a2 2 0 00-.855.889' clip-rule='evenodd'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-midjourney-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#f4ede0'%3E%3Cpath d='M26.648 25.426c-.675 0-1.144-.394-1.557-.74-.367-.31-.684-.576-1.105-.576s-.737.266-1.104.575c-.413.347-.882.74-1.558.74-.675 0-1.144-.393-1.557-.74-.367-.308-.685-.575-1.105-.575s-.738.267-1.105.576c-.413.347-.881.74-1.557.74s-1.144-.393-1.557-.74c-.367-.309-.685-.576-1.105-.576s-.738.267-1.105.576c-.413.346-.881.74-1.557.74-1.009-.119-1.63-.615-2.13-1.013-.344-.274-.616-.491-.877-.491-.495 0-.877.409-1.245.804-.336.36-.653.7-1.073.7a.351.351 0 010-.703c.115 0 .372-.275.559-.476.427-.458.958-1.028 1.759-1.028.507 0 .9.314 1.315.645.452.36.965.77 1.734.861.379-.002.696-.268 1.063-.577.413-.347.881-.74 1.557-.74.677 0 1.144.393 1.558.74.367.309.685.576 1.105.576s.737-.267 1.104-.576c.413-.347.882-.74 1.558-.74.675 0 1.144.393 1.557.74.367.309.685.575 1.105.575s.738-.266 1.105-.575c.413-.348.881-.74 1.557-.74s1.144.392 1.557.74c.367.308.685.575 1.105.575a.351.351 0 110 .703'/%3E%3Cpath d='M20.048 24.356a.35.35 0 01-.148-.67c1.309-.608 2.915-1.415 4.306-2.477L7.434 22.243l.597 1.138a.352.352 0 01-.62.33l-.85-1.623a.352.352 0 01.289-.514l18.385-1.132a.35.35 0 01.258.61c-1.614 1.47-3.678 2.52-5.298 3.272a.34.34 0 01-.147.032m3.128-4.26a.4.4 0 01-.128-.024l-.235-.094c-.7-.283-1.207-.487-2.137-.25a.35.35 0 01-.425-.247c-1.279-4.653-3.404-8.033-6.313-10.046a.352.352 0 01.302-.625c3.137.96 7.718 5.645 9.273 10.834a.353.353 0 01-.337.452m-1.744-1.174c.447 0 .82.096 1.178.224-1.18-3.318-3.566-6.345-5.863-8.138 1.777 2.009 3.148 4.675 4.09 7.968q.32-.055.595-.054'/%3E%3Cpath d='M8.21 20.826a.351.351 0 01-.276-.569c4.05-5.148 1.384-10.913.05-13.152a.35.35 0 01.44-.503C12.17 8.204 18.13 13.034 19.2 19.774a.351.351 0 01-.477.381c-3.742-1.51-7.216-1.301-10.328.618a.35.35 0 01-.184.053m.913-13.11c1.312 2.57 2.893 7.259.202 11.76 2.798-1.293 5.84-1.36 9.07-.197-1.16-5.596-5.816-9.742-9.272-11.564'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#ffffff'%3E%3Cpath d='M26.648 25.426c-.675 0-1.144-.394-1.557-.74-.367-.31-.684-.576-1.105-.576s-.737.266-1.104.575c-.413.347-.882.74-1.558.74-.675 0-1.144-.393-1.557-.74-.367-.308-.685-.575-1.105-.575s-.738.267-1.105.576c-.413.347-.881.74-1.557.74s-1.144-.393-1.557-.74c-.367-.309-.685-.576-1.105-.576s-.738.267-1.105.576c-.413.346-.881.74-1.557.74-1.009-.119-1.63-.615-2.13-1.013-.344-.274-.616-.491-.877-.491-.495 0-.877.409-1.245.804-.336.36-.653.7-1.073.7a.351.351 0 010-.703c.115 0 .372-.275.559-.476.427-.458.958-1.028 1.759-1.028.507 0 .9.314 1.315.645.452.36.965.77 1.734.861.379-.002.696-.268 1.063-.577.413-.347.881-.74 1.557-.74.677 0 1.144.393 1.558.74.367.309.685.576 1.105.576s.737-.267 1.104-.576c.413-.347.882-.74 1.558-.74.675 0 1.144.393 1.557.74.367.309.685.575 1.105.575s.738-.266 1.105-.575c.413-.348.881-.74 1.557-.74s1.144.392 1.557.74c.367.308.685.575 1.105.575a.351.351 0 110 .703'/%3E%3Cpath d='M20.048 24.356a.35.35 0 01-.148-.67c1.309-.608 2.915-1.415 4.306-2.477L7.434 22.243l.597 1.138a.352.352 0 01-.62.33l-.85-1.623a.352.352 0 01.289-.514l18.385-1.132a.35.35 0 01.258.61c-1.614 1.47-3.678 2.52-5.298 3.272a.34.34 0 01-.147.032m3.128-4.26a.4.4 0 01-.128-.024l-.235-.094c-.7-.283-1.207-.487-2.137-.25a.35.35 0 01-.425-.247c-1.279-4.653-3.404-8.033-6.313-10.046a.352.352 0 01.302-.625c3.137.96 7.718 5.645 9.273 10.834a.353.353 0 01-.337.452m-1.744-1.174c.447 0 .82.096 1.178.224-1.18-3.318-3.566-6.345-5.863-8.138 1.777 2.009 3.148 4.675 4.09 7.968q.32-.055.595-.054'/%3E%3Cpath d='M8.21 20.826a.351.351 0 01-.276-.569c4.05-5.148 1.384-10.913.05-13.152a.35.35 0 01.44-.503C12.17 8.204 18.13 13.034 19.2 19.774a.351.351 0 01-.477.381c-3.742-1.51-7.216-1.301-10.328.618a.35.35 0 01-.184.053m.913-13.11c1.312 2.57 2.893 7.259.202 11.76 2.798-1.293 5.84-1.36 9.07-.197-1.16-5.596-5.816-9.742-9.272-11.564'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-minimax-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='M20.278 6c1.156 0 2.093.927 2.093 2.07v12.501a.74.74 0 00.744.709.74.74 0 00.743-.709v-7.472a2.06 2.06 0 012.071-2.049A2.06 2.06 0 0128 13.1v6.561a.65.65 0 01-.652.645.65.65 0 01-.653-.645V13.1a.763.763 0 00-1.058-.701.76.76 0 00-.474.701v7.472a2.036 2.036 0 01-2.048 2.026 2.04 2.04 0 01-2.048-2.026v-12.5a.785.785 0 00-.788-.753.785.785 0 00-.789.752l-.001 15.904A2.037 2.037 0 0117.441 26a2.04 2.04 0 01-2.048-2.026V22.04c0-.356.292-.645.652-.645s.652.289.652.645v1.934c0 .263.142.506.372.638a.753.753 0 001.016-.269c.065-.112.1-.24.1-.369V8.07c0-1.143.937-2.07 2.093-2.07m-5.674 0c1.156 0 2.093.927 2.093 2.07v11.523a.65.65 0 01-.652.645.647.647 0 01-.652-.645V8.07a.785.785 0 00-.789-.78.785.785 0 00-.789.78v14.013a2.06 2.06 0 01-2.07 2.048 2.06 2.06 0 01-2.071-2.048V13.1a.76.76 0 00-.766-.758.763.763 0 00-.766.758v3.8a2.06 2.06 0 01-2.071 2.049A2.06 2.06 0 014 16.9v-1.378c0-.357.292-.646.652-.646s.653.29.653.646V16.9c0 .418.343.757.766.757a.76.76 0 00.766-.757v-3.801a2.06 2.06 0 012.07-2.048 2.06 2.06 0 012.071 2.048v8.984c0 .419.343.758.767.758a.76.76 0 00.766-.758V8.07c0-1.143.937-2.07 2.093-2.07'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='M20.278 6c1.156 0 2.093.927 2.093 2.07v12.501a.74.74 0 00.744.709.74.74 0 00.743-.709v-7.472a2.06 2.06 0 012.071-2.049A2.06 2.06 0 0128 13.1v6.561a.65.65 0 01-.652.645.65.65 0 01-.653-.645V13.1a.763.763 0 00-1.058-.701.76.76 0 00-.474.701v7.472a2.036 2.036 0 01-2.048 2.026 2.04 2.04 0 01-2.048-2.026v-12.5a.785.785 0 00-.788-.753.785.785 0 00-.789.752l-.001 15.904A2.037 2.037 0 0117.441 26a2.04 2.04 0 01-2.048-2.026V22.04c0-.356.292-.645.652-.645s.652.289.652.645v1.934c0 .263.142.506.372.638a.753.753 0 001.016-.269c.065-.112.1-.24.1-.369V8.07c0-1.143.937-2.07 2.093-2.07m-5.674 0c1.156 0 2.093.927 2.093 2.07v11.523a.65.65 0 01-.652.645.647.647 0 01-.652-.645V8.07a.785.785 0 00-.789-.78.785.785 0 00-.789.78v14.013a2.06 2.06 0 01-2.07 2.048 2.06 2.06 0 01-2.071-2.048V13.1a.76.76 0 00-.766-.758.763.763 0 00-.766.758v3.8a2.06 2.06 0 01-2.071 2.049A2.06 2.06 0 014 16.9v-1.378c0-.357.292-.646.652-.646s.653.29.653.646V16.9c0 .418.343.757.766.757a.76.76 0 00.766-.757v-3.801a2.06 2.06 0 012.07-2.048 2.06 2.06 0 012.071 2.048v8.984c0 .419.343.758.767.758a.76.76 0 00.766-.758V8.07c0-1.143.937-2.07 2.093-2.07'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-openai-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='M14.834 5c-2.44 0-4.607 1.55-5.362 3.837a5.57 5.57 0 00-3.715 2.66 5.48 5.48 0 00.695 6.496 5.4 5.4 0 00.475 4.492c1.216 2.093 3.663 3.167 6.056 2.668A5.6 5.6 0 0017.167 27c2.439 0 4.606-1.55 5.362-3.837a5.54 5.54 0 003.708-2.659 5.47 5.47 0 00-.687-6.497V14a5.41 5.41 0 00-.476-4.5c-1.216-2.086-3.662-3.159-6.048-2.66A5.62 5.62 0 0014.834 5m0 1.43-.008.007c.982 0 1.926.335 2.68.954-.03.015-.09.053-.135.074l-4.44 2.527a.71.71 0 00-.363.625v5.93l-1.91-1.088v-4.901c-.002-2.277 1.867-4.124 4.176-4.128m5.349 1.727a4.19 4.19 0 013.63 2.066c.483.835.664 1.81.498 2.756-.031-.022-.09-.052-.128-.074l-4.44-2.534a.75.75 0 00-.732 0l-5.204 2.966V11.16l4.296-2.45a4.2 4.2 0 012.08-.554M9.2 10.407v5.208c0 .26.135.492.362.625l5.195 2.957-1.918 1.096-4.29-2.444c-1.995-1.141-2.678-3.661-1.525-5.632a4.18 4.18 0 012.176-1.81m9.953 1.29 4.297 2.444a4.087 4.087 0 011.525 5.632l.007.007a4.16 4.16 0 01-2.174 1.804v-5.209a.71.71 0 00-.363-.625l-5.202-2.966zm-3.157 1.796 2.19 1.25v2.496l-2.19 1.251-2.19-1.25v-2.496zm3.444 1.966 1.91 1.088v4.894c0 2.28-1.872 4.128-4.176 4.128v-.007a4.2 4.2 0 01-2.673-.954c.03-.015.098-.053.135-.075l4.44-2.525a.7.7 0 00.362-.625zm-1.247 3.204v2.176l-4.297 2.443c-2.002 1.133-4.553.463-5.709-1.505h.008a4.05 4.05 0 01-.5-2.756c.032.022.092.052.129.074l4.44 2.534a.75.75 0 00.732 0z'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='M14.834 5c-2.44 0-4.607 1.55-5.362 3.837a5.57 5.57 0 00-3.715 2.66 5.48 5.48 0 00.695 6.496 5.4 5.4 0 00.475 4.492c1.216 2.093 3.663 3.167 6.056 2.668A5.6 5.6 0 0017.167 27c2.439 0 4.606-1.55 5.362-3.837a5.54 5.54 0 003.708-2.659 5.47 5.47 0 00-.687-6.497V14a5.41 5.41 0 00-.476-4.5c-1.216-2.086-3.662-3.159-6.048-2.66A5.62 5.62 0 0014.834 5m0 1.43-.008.007c.982 0 1.926.335 2.68.954-.03.015-.09.053-.135.074l-4.44 2.527a.71.71 0 00-.363.625v5.93l-1.91-1.088v-4.901c-.002-2.277 1.867-4.124 4.176-4.128m5.349 1.727a4.19 4.19 0 013.63 2.066c.483.835.664 1.81.498 2.756-.031-.022-.09-.052-.128-.074l-4.44-2.534a.75.75 0 00-.732 0l-5.204 2.966V11.16l4.296-2.45a4.2 4.2 0 012.08-.554M9.2 10.407v5.208c0 .26.135.492.362.625l5.195 2.957-1.918 1.096-4.29-2.444c-1.995-1.141-2.678-3.661-1.525-5.632a4.18 4.18 0 012.176-1.81m9.953 1.29 4.297 2.444a4.087 4.087 0 011.525 5.632l.007.007a4.16 4.16 0 01-2.174 1.804v-5.209a.71.71 0 00-.363-.625l-5.202-2.966zm-3.157 1.796 2.19 1.25v2.496l-2.19 1.251-2.19-1.25v-2.496zm3.444 1.966 1.91 1.088v4.894c0 2.28-1.872 4.128-4.176 4.128v-.007a4.2 4.2 0 01-2.673-.954c.03-.015.098-.053.135-.075l4.44-2.525a.7.7 0 00.362-.625zm-1.247 3.204v2.176l-4.297 2.443c-2.002 1.133-4.553.463-5.709-1.505h.008a4.05 4.05 0 01-.5-2.756c.032.022.092.052.129.074l4.44 2.534a.75.75 0 00.732 0z'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-pixverse-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#f4ede0'%3E%3Cpath d='m15.314 28.826-6.498-3.058V9.036c0-.795.348-1.677.91-2.238l1.502-1.503 6.568 21.373c.462 1.493-1.068 2.823-2.482 2.158'/%3E%3Cpath d='m24.371 12.135-7.41-8.153a2.996 2.996 0 00-4.335-.103l-2.9 2.919c-.554.632-.87 1.297-.87 2.092v16.732l14.84-8.904a2.996 2.996 0 00.675-4.583'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#ffffff'%3E%3Cpath d='m15.314 28.826-6.498-3.058V9.036c0-.795.348-1.677.91-2.238l1.502-1.503 6.568 21.373c.462 1.493-1.068 2.823-2.482 2.158'/%3E%3Cpath d='m24.371 12.135-7.41-8.153a2.996 2.996 0 00-4.335-.103l-2.9 2.919c-.554.632-.87 1.297-.87 2.092v16.732l14.84-8.904a2.996 2.996 0 00.675-4.583'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-pollo-ai-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#f4ede0'%3E%3Cpath d='M9.72 5.386c4.413-.937 18.166 5.704 17.789 10.066-.402 4.64-9.956 9.165-16.23 10.743q.007-.342.018-.714c.037-1.172.09-2.508.166-3.662 2.166-.394 4.717-.876 6.766-1.618 1.08-.391 2.114-.886 2.895-1.545.8-.675 1.413-1.595 1.414-2.78 0-1.132-.586-2.028-1.313-2.691-.717-.655-1.657-1.166-2.614-1.571-1.92-.814-4.21-1.325-5.762-1.638a1.737 1.737 0 00-2.014 1.21l-.01.042c-.334 1.248-1.123 4.524-1.574 9.14-.138 1.419-.223 3.419-.274 5.041-.014.453-.024.879-.033 1.258-.792.112-1.468.147-1.981.092-1.668-.18-3.172-.966-2.07-10.066 1.104-9.1 3.448-11.015 4.828-11.307'/%3E%3Cpath d='M13.352 12.454c1.382.304 2.998.723 4.353 1.297.845.359 1.515.747 1.956 1.15.432.394.555.713.555.976 0 .294-.131.618-.589 1.005-.477.402-1.215.784-2.189 1.137-1.5.543-3.339.942-5.153 1.287a.446.446 0 01-.526-.492 57 57 0 011.068-6.031.44.44 0 01.525-.329'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cg fill='#ffffff'%3E%3Cpath d='M9.72 5.386c4.413-.937 18.166 5.704 17.789 10.066-.402 4.64-9.956 9.165-16.23 10.743q.007-.342.018-.714c.037-1.172.09-2.508.166-3.662 2.166-.394 4.717-.876 6.766-1.618 1.08-.391 2.114-.886 2.895-1.545.8-.675 1.413-1.595 1.414-2.78 0-1.132-.586-2.028-1.313-2.691-.717-.655-1.657-1.166-2.614-1.571-1.92-.814-4.21-1.325-5.762-1.638a1.737 1.737 0 00-2.014 1.21l-.01.042c-.334 1.248-1.123 4.524-1.574 9.14-.138 1.419-.223 3.419-.274 5.041-.014.453-.024.879-.033 1.258-.792.112-1.468.147-1.981.092-1.668-.18-3.172-.966-2.07-10.066 1.104-9.1 3.448-11.015 4.828-11.307'/%3E%3Cpath d='M13.352 12.454c1.382.304 2.998.723 4.353 1.297.845.359 1.515.747 1.956 1.15.432.394.555.713.555.976 0 .294-.131.618-.589 1.005-.477.402-1.215.784-2.189 1.137-1.5.543-3.339.942-5.153 1.287a.446.446 0 01-.526-.492 57 57 0 011.068-6.031.44.44 0 01.525-.329'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-recraft-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='M16.148 5.007a8.113 8.113 0 010 16.224h-.053v.001l2.848.86h4.474l3.255 4.901h-8.885l-2.518-5.76v-.003h-.06q-.388-.001-.749-.235l-.007 5.996H5.518l3.177-11.408h3.546a20 20 0 01-.147-2.464c0-4.48 1.395-8.112 3.116-8.112zm-.938 1.139c-.008 0-.036 0-.092.03a1.1 1.1 0 00-.278.234c-.245.27-.518.724-.77 1.381-.502 1.307-.837 3.191-.837 5.328s.335 4.02.837 5.327c.252.658.525 1.111.77 1.381.12.132.215.2.278.233.057.03.084.032.091.032.008 0 .036 0 .093-.031a1.1 1.1 0 00.277-.234c.244-.27.518-.723.77-1.38.502-1.308.837-3.191.837-5.328s-.335-4.02-.837-5.328c-.252-.657-.526-1.111-.77-1.38-.12-.132-.214-.2-.277-.234a.2.2 0 00-.092-.031'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='M16.148 5.007a8.113 8.113 0 010 16.224h-.053v.001l2.848.86h4.474l3.255 4.901h-8.885l-2.518-5.76v-.003h-.06q-.388-.001-.749-.235l-.007 5.996H5.518l3.177-11.408h3.546a20 20 0 01-.147-2.464c0-4.48 1.395-8.112 3.116-8.112zm-.938 1.139c-.008 0-.036 0-.092.03a1.1 1.1 0 00-.278.234c-.245.27-.518.724-.77 1.381-.502 1.307-.837 3.191-.837 5.328s.335 4.02.837 5.327c.252.658.525 1.111.77 1.381.12.132.215.2.278.233.057.03.084.032.091.032.008 0 .036 0 .093-.031a1.1 1.1 0 00.277-.234c.244-.27.518-.723.77-1.38.502-1.308.837-3.191.837-5.328s-.335-4.02-.837-5.328c-.252-.657-.526-1.111-.77-1.38-.12-.132-.214-.2-.277-.234a.2.2 0 00-.092-.031'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-runway-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='M21.866 26.987c-2.666.243-4.894-2.88-6.603-4.464-.864 6.224-10.27 5.634-10.263-.68.003-2.652 0-9.133 0-11.702 0-.923.254-1.853.729-2.642.902-1.53 2.646-2.517 4.422-2.498 2.675.003 9.117-.003 11.715 0 6.32 0 6.92 9.402.674 10.249l2.964 2.96c3.256 3.062.813 8.911-3.638 8.776m-1.436-3.704c1.837 1.892 4.769-1.04 2.878-2.873l-5.139-5.131h-2.874v2.873l4.442 4.435zM8.112 21.846c-.042 2.63 4.11 2.64 4.068 0V10.141c.036-1.311-1.351-2.353-2.604-1.95a2.05 2.05 0 00-1.464 1.988zm13.754-9.675c2.64.042 2.636-4.104 0-4.063h-6.978c.53 1.116.395 2.854.404 4.063z'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='M21.866 26.987c-2.666.243-4.894-2.88-6.603-4.464-.864 6.224-10.27 5.634-10.263-.68.003-2.652 0-9.133 0-11.702 0-.923.254-1.853.729-2.642.902-1.53 2.646-2.517 4.422-2.498 2.675.003 9.117-.003 11.715 0 6.32 0 6.92 9.402.674 10.249l2.964 2.96c3.256 3.062.813 8.911-3.638 8.776m-1.436-3.704c1.837 1.892 4.769-1.04 2.878-2.873l-5.139-5.131h-2.874v2.873l4.442 4.435zM8.112 21.846c-.042 2.63 4.11 2.64 4.068 0V10.141c.036-1.311-1.351-2.353-2.604-1.95a2.05 2.05 0 00-1.464 1.988zm13.754-9.675c2.64.042 2.636-4.104 0-4.063h-6.978c.53 1.116.395 2.854.404 4.063z'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-seaweed-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='M8.772 23.623 5 24.593V7.407l3.772.97zM27 24.629l-3.78.97V6.4l3.78.963zm-12.242-.481-3.772.97V14.994l3.771.97zm2.464-10.655 3.779-.97v10.123l-3.78-.97z'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='M8.772 23.623 5 24.593V7.407l3.772.97zM27 24.629l-3.78.97V6.4l3.78.963zm-12.242-.481-3.772.97V14.994l3.771.97zm2.464-10.655 3.779-.97v10.123l-3.78-.97z'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-stable-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='M27 22.554a2.98 2.98 0 11-5.958 0 2.98 2.98 0 015.958 0M7.884 24.871a15.3 15.3 0 004.22.577q2.622 0 4.326-.787 1.73-.786 2.596-2.07a4.96 4.96 0 00.865-2.832q0-1.441-.603-2.386a4.5 4.5 0 00-1.52-1.52 8.8 8.8 0 00-2.098-.918 34 34 0 00-2.28-.603 51 51 0 01-2.072-.524q-.944-.262-1.52-.682-.577-.445-.577-1.153 0-.603.34-1.049.342-.471 1.128-.76t2.019-.289q1.232 0 2.516.367c.857.228 2.118.698 2.975 1.187V7.854s-2.384-1.387-5.465-1.387c-2.449 0-3.172.263-4.326.787q-1.703.76-2.57 2.07A5.1 5.1 0 005 12.183q0 1.47.577 2.412.602.944 1.547 1.52.944.578 2.07.945 1.155.366 2.281.629 1.155.236 2.098.524.944.262 1.52.708.577.42.577 1.153 0 .578-.367 1.023-.368.445-1.154.708-.76.236-2.018.236-1.652 0-3.277-.525c-1.066-.367-2.49-1.197-3.277-1.756l.002 4.183s.959.527 2.305.93'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='M27 22.554a2.98 2.98 0 11-5.958 0 2.98 2.98 0 015.958 0M7.884 24.871a15.3 15.3 0 004.22.577q2.622 0 4.326-.787 1.73-.786 2.596-2.07a4.96 4.96 0 00.865-2.832q0-1.441-.603-2.386a4.5 4.5 0 00-1.52-1.52 8.8 8.8 0 00-2.098-.918 34 34 0 00-2.28-.603 51 51 0 01-2.072-.524q-.944-.262-1.52-.682-.577-.445-.577-1.153 0-.603.34-1.049.342-.471 1.128-.76t2.019-.289q1.232 0 2.516.367c.857.228 2.118.698 2.975 1.187V7.854s-2.384-1.387-5.465-1.387c-2.449 0-3.172.263-4.326.787q-1.703.76-2.57 2.07A5.1 5.1 0 005 12.183q0 1.47.577 2.412.602.944 1.547 1.52.944.578 2.07.945 1.155.366 2.281.629 1.155.236 2.098.524.944.262 1.52.708.577.42.577 1.153 0 .578-.367 1.023-.368.445-1.154.708-.76.236-2.018.236-1.652 0-3.277-.525c-1.066-.367-2.49-1.197-3.277-1.756l.002 4.183s.959.527 2.305.93'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-tywx-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='m26.931 18.334-2.544-4.408-.3-.52 1.348-2.333a.52.52 0 000-.518L23.937 7.96a.52.52 0 00-.449-.26h-5.69L16.45 5.368a.52.52 0 00-.449-.26h-2.995a.52.52 0 00-.45.26l-2.545 4.41-.3.517H7.016a.52.52 0 00-.45.26l-1.496 2.59a.52.52 0 000 .518l2.845 4.929-1.347 2.334a.53.53 0 000 .518l1.497 2.594a.52.52 0 00.45.26h5.689l1.347 2.334a.52.52 0 00.449.26h2.995a.52.52 0 00.448-.26l2.846-4.928h2.695a.52.52 0 00.448-.26l1.498-2.593a.51.51 0 000-.519zM13.005 5.625l1.498 2.594-1.498 2.594h11.98l-1.496 2.592H11.81l-1.649-2.853zm1.199 18.157h-5.69l1.498-2.596h2.995l-5.99-10.373h2.994l1.497 2.593 4.342 7.523-1.647 2.854m9.283-5.19L21.99 16 16 26.374l-1.498-2.594L16 21.186l4.343-7.52h3.295l2.845 4.926z'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='m26.931 18.334-2.544-4.408-.3-.52 1.348-2.333a.52.52 0 000-.518L23.937 7.96a.52.52 0 00-.449-.26h-5.69L16.45 5.368a.52.52 0 00-.449-.26h-2.995a.52.52 0 00-.45.26l-2.545 4.41-.3.517H7.016a.52.52 0 00-.45.26l-1.496 2.59a.52.52 0 000 .518l2.845 4.929-1.347 2.334a.53.53 0 000 .518l1.497 2.594a.52.52 0 00.45.26h5.689l1.347 2.334a.52.52 0 00.449.26h2.995a.52.52 0 00.448-.26l2.846-4.928h2.695a.52.52 0 00.448-.26l1.498-2.593a.51.51 0 000-.519zM13.005 5.625l1.498 2.594-1.498 2.594h11.98l-1.496 2.592H11.81l-1.649-2.853zm1.199 18.157h-5.69l1.498-2.596h2.995l-5.99-10.373h2.994l1.497 2.593 4.342 7.523-1.647 2.854m9.283-5.19L21.99 16 16 26.374l-1.498-2.594L16 21.186l4.343-7.52h3.295l2.845 4.926z'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-vidu-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='M24.607 6.5c-2.917-.976-5.426 1.094-6.011 2.988 0 0-2.105 6.827-3.002 9.676-.428 1.358-1.489 3.582-3.487 3.582-1.627 0-2.463-1.543-2.816-2.461l-2.426-6.531c-.281-.688.013-2.06 1.14-2.47 1.204-.437 1.978.58 2.178 1.119l3.022 7.818c.72-.938 1.178-2.463 1.476-3.543l-1.984-5.26c-.941-2.456-3.43-3.572-5.735-2.714-1.867.695-3.664 3.074-2.687 6.064L6.78 21.27c.38.986 1.881 4.205 5.275 4.205 4.073 0 5.601-3.507 6.449-6.279.424-1.386 2.749-8.883 2.749-8.883.338-1.12 1.71-1.442 2.568-1.16.605.198 1.698 1.042 1.345 2.348-.066.239-1.92 6.27-2.604 8.105-.357.957-1.262 3.035-3.324 2.746-.628 1.405-1.15 2.221-1.94 2.954 2.572 1.23 6.32-.008 7.898-4.823.586-1.79 2.644-8.246 2.644-8.246.598-1.982-.469-4.814-3.232-5.737'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='M24.607 6.5c-2.917-.976-5.426 1.094-6.011 2.988 0 0-2.105 6.827-3.002 9.676-.428 1.358-1.489 3.582-3.487 3.582-1.627 0-2.463-1.543-2.816-2.461l-2.426-6.531c-.281-.688.013-2.06 1.14-2.47 1.204-.437 1.978.58 2.178 1.119l3.022 7.818c.72-.938 1.178-2.463 1.476-3.543l-1.984-5.26c-.941-2.456-3.43-3.572-5.735-2.714-1.867.695-3.664 3.074-2.687 6.064L6.78 21.27c.38.986 1.881 4.205 5.275 4.205 4.073 0 5.601-3.507 6.449-6.279.424-1.386 2.749-8.883 2.749-8.883.338-1.12 1.71-1.442 2.568-1.16.605.198 1.698 1.042 1.345 2.348-.066.239-1.92 6.27-2.604 8.105-.357.957-1.262 3.035-3.324 2.746-.628 1.405-1.15 2.221-1.94 2.954 2.572 1.23 6.32-.008 7.898-4.823.586-1.79 2.644-8.246 2.644-8.246.598-1.982-.469-4.814-3.232-5.737'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="logo-xai-color"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#f4ede0' d='m12.922 23.856-2.465 3.478H5.64l4.818-6.925zm8.54 3.477h-5.12l-10.73-15.33h5.119zm4.927 0h-3.586l-.41-15.386 3.996-5.638zm0-22.666-9.965 14.235-2.408-3.56L21.57 4.667z'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' width='32' height='32'%3E%3Cpath fill='#ffffff' d='m12.922 23.856-2.465 3.478H5.64l4.818-6.925zm8.54 3.477h-5.12l-10.73-15.33h5.119zm4.927 0h-3.586l-.41-15.386 3.996-5.638zm0-22.666-9.965 14.235-2.408-3.56L21.57 4.667z'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-api-voice"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' width='36' height='36'%3E%3Cg fill='none'%3E%3Cg clip-path='url(%23pol-api-voice_a)'%3E%3Cpath fill='#f4ede0' d='m31.069 10.692-.37.849a.76.76 0 01-1.4 0l-.37-.849a6.54 6.54 0 00-3.33-3.375l-1.138-.509a.795.795 0 010-1.444l1.076-.479a6.56 6.56 0 003.376-3.489l.381-.916a.759.759 0 011.413 0l.38.915a6.56 6.56 0 003.375 3.49l1.077.48a.795.795 0 010 1.443l-1.14.507a6.54 6.54 0 00-3.329 3.377M12.75 9h-3v18h3zM6 15H3v6h3zM19.5 3h-3v30h3zm6.75 9h-3v15h3zM33 15h-3v6h3z'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='pol-api-voice_a'%3E%3Cpath fill='%23fff' d='M0 0h36v36H0z'/%3E%3C/clipPath%3E%3C/defs%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' width='36' height='36'%3E%3Cg fill='none'%3E%3Cg clip-path='url(%23pol-api-voice_a)'%3E%3Cpath fill='#ffffff' d='m31.069 10.692-.37.849a.76.76 0 01-1.4 0l-.37-.849a6.54 6.54 0 00-3.33-3.375l-1.138-.509a.795.795 0 010-1.444l1.076-.479a6.56 6.56 0 003.376-3.489l.381-.916a.759.759 0 011.413 0l.38.915a6.56 6.56 0 003.375 3.49l1.077.48a.795.795 0 010 1.443l-1.14.507a6.54 6.54 0 00-3.329 3.377M12.75 9h-3v18h3zM6 15H3v6h3zM19.5 3h-3v30h3zm6.75 9h-3v15h3zM33 15h-3v6h3z'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='pol-api-voice_a'%3E%3Cpath fill='%23fff' d='M0 0h36v36H0z'/%3E%3C/clipPath%3E%3C/defs%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-classification-character-voiceover"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cg fill='#f4ede0'%3E%3Cpath d='M8.75 14.6c1.81 0 3.49.488 4.742 1.323C14.74 16.754 15.65 18 15.65 19.5a.9.9 0 01-1.8 0c0-.71-.432-1.462-1.357-2.08-.918-.612-2.24-1.02-3.743-1.02-1.504 0-2.825.409-3.743 1.02-.925.617-1.357 1.37-1.357 2.08a.9.9 0 01-1.8 0c0-1.499.911-2.746 2.158-3.577C5.26 15.088 6.94 14.6 8.75 14.6'/%3E%3Cpath fill-rule='evenodd' d='M8.75 3.6a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8m0 1.8a3.1 3.1 0 100 6.2 3.1 3.1 0 000-6.2' clip-rule='evenodd'/%3E%3Cpath d='M19 2a1 1 0 011 1v6a1 1 0 11-2 0V3a1 1 0 011-1m-3 2c.552 0 1 .358 1 .8v2.4c0 .442-.448.8-1 .8s-1-.358-1-.8V4.8c0-.442.448-.8 1-.8m6 0a1 1 0 011 1v2a1 1 0 11-2 0V5a1 1 0 011-1'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cg fill='#ffffff'%3E%3Cpath d='M8.75 14.6c1.81 0 3.49.488 4.742 1.323C14.74 16.754 15.65 18 15.65 19.5a.9.9 0 01-1.8 0c0-.71-.432-1.462-1.357-2.08-.918-.612-2.24-1.02-3.743-1.02-1.504 0-2.825.409-3.743 1.02-.925.617-1.357 1.37-1.357 2.08a.9.9 0 01-1.8 0c0-1.499.911-2.746 2.158-3.577C5.26 15.088 6.94 14.6 8.75 14.6'/%3E%3Cpath fill-rule='evenodd' d='M8.75 3.6a4.9 4.9 0 110 9.8 4.9 4.9 0 010-9.8m0 1.8a3.1 3.1 0 100 6.2 3.1 3.1 0 000-6.2' clip-rule='evenodd'/%3E%3Cpath d='M19 2a1 1 0 011 1v6a1 1 0 11-2 0V3a1 1 0 011-1m-3 2c.552 0 1 .358 1 .8v2.4c0 .442-.448.8-1 .8s-1-.358-1-.8V4.8c0-.442.448-.8 1-.8m6 0a1 1 0 011 1v2a1 1 0 11-2 0V5a1 1 0 011-1'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-clock"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#f4ede0' fill-rule='evenodd' d='M12 21c4.352 0 7.881-3.496 7.881-7.807S16.353 5.386 12 5.386s-7.881 3.495-7.881 7.807c0 4.311 3.528 7.807 7.88 7.807m0-11.928c.363 0 .657.292.657.651v3.2l1.996 1.979a.65.65 0 010 .92.66.66 0 01-.929 0l-2.188-2.17a.65.65 0 01-.193-.459v-3.47c0-.36.294-.65.657-.65M8.616 3.306a.65.65 0 01-.209.896l-3.502 2.17a.66.66 0 01-.996-.445.65.65 0 01.3-.659L7.71 3.1a.66.66 0 01.906.207m6.767 0a.66.66 0 01.904-.207l3.503 2.17a.648.648 0 01-.201 1.185.66.66 0 01-.495-.083l-3.502-2.169a.65.65 0 01-.21-.896' clip-rule='evenodd'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#ffffff' fill-rule='evenodd' d='M12 21c4.352 0 7.881-3.496 7.881-7.807S16.353 5.386 12 5.386s-7.881 3.495-7.881 7.807c0 4.311 3.528 7.807 7.88 7.807m0-11.928c.363 0 .657.292.657.651v3.2l1.996 1.979a.65.65 0 010 .92.66.66 0 01-.929 0l-2.188-2.17a.65.65 0 01-.193-.459v-3.47c0-.36.294-.65.657-.65M8.616 3.306a.65.65 0 01-.209.896l-3.502 2.17a.66.66 0 01-.996-.445.65.65 0 01.3-.659L7.71 3.1a.66.66 0 01.906.207m6.767 0a.66.66 0 01.904-.207l3.503 2.17a.648.648 0 01-.201 1.185.66.66 0 01-.495-.083l-3.502-2.169a.65.65 0 01-.21-.896' clip-rule='evenodd'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-credits"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#f4ede0' d='M4.456 9.9c1.605.903 4.384 1.5 7.544 1.5s5.939-.597 7.544-1.5c.92.518 1.456 1.136 1.456 1.8 0 1.823-4.03 3.3-9 3.3s-9-1.477-9-3.3c0-.664.535-1.282 1.456-1.8m.601 5.1c1.65.733 4.148 1.2 6.943 1.2s5.292-.467 6.943-1.2c1.285.57 2.057 1.302 2.057 2.1 0 1.823-4.03 3.3-9 3.3s-9-1.477-9-3.3c0-.798.772-1.53 2.057-2.1M12 10.2c-4.97 0-9-1.477-9-3.3s4.03-3.3 9-3.3 9 1.477 9 3.3-4.03 3.3-9 3.3'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#ffffff' d='M4.456 9.9c1.605.903 4.384 1.5 7.544 1.5s5.939-.597 7.544-1.5c.92.518 1.456 1.136 1.456 1.8 0 1.823-4.03 3.3-9 3.3s-9-1.477-9-3.3c0-.664.535-1.282 1.456-1.8m.601 5.1c1.65.733 4.148 1.2 6.943 1.2s5.292-.467 6.943-1.2c1.285.57 2.057 1.302 2.057 2.1 0 1.823-4.03 3.3-9 3.3s-9-1.477-9-3.3c0-.798.772-1.53 2.057-2.1M12 10.2c-4.97 0-9-1.477-9-3.3s4.03-3.3 9-3.3 9 1.477 9 3.3-4.03 3.3-9 3.3'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-frames-to-video"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cg fill='#f4ede0'%3E%3Cpath d='M13 12.473a.75.75 0 011.191-.607l2.1 1.528a.75.75 0 010 1.212l-2.1 1.528A.75.75 0 0113 15.527z'/%3E%3Cpath fill-rule='evenodd' d='M14 4.1A2.9 2.9 0 0116.9 7v1.1H19a2.9 2.9 0 012.9 2.9v6a2.9 2.9 0 01-2.9 2.9h-9A2.9 2.9 0 017.1 17v-.106a1 1 0 01-.1.006H5A2.9 2.9 0 012.1 14V7A2.9 2.9 0 015 4.1zm-4 5.8A1.1 1.1 0 008.9 11v6a1.1 1.1 0 001.1 1.1h9a1.1 1.1 0 001.1-1.1v-6A1.1 1.1 0 0019 9.9zm-5-4A1.1 1.1 0 003.9 7v7A1.1 1.1 0 005 15.1h2a1 1 0 01.1.005V11A2.9 2.9 0 0110 8.1h5.1V7A1.1 1.1 0 0014 5.9z' clip-rule='evenodd'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cg fill='#ffffff'%3E%3Cpath d='M13 12.473a.75.75 0 011.191-.607l2.1 1.528a.75.75 0 010 1.212l-2.1 1.528A.75.75 0 0113 15.527z'/%3E%3Cpath fill-rule='evenodd' d='M14 4.1A2.9 2.9 0 0116.9 7v1.1H19a2.9 2.9 0 012.9 2.9v6a2.9 2.9 0 01-2.9 2.9h-9A2.9 2.9 0 017.1 17v-.106a1 1 0 01-.1.006H5A2.9 2.9 0 012.1 14V7A2.9 2.9 0 015 4.1zm-4 5.8A1.1 1.1 0 008.9 11v6a1.1 1.1 0 001.1 1.1h9a1.1 1.1 0 001.1-1.1v-6A1.1 1.1 0 0019 9.9zm-5-4A1.1 1.1 0 003.9 7v7A1.1 1.1 0 005 15.1h2a1 1 0 01.1.005V11A2.9 2.9 0 0110 8.1h5.1V7A1.1 1.1 0 0014 5.9z' clip-rule='evenodd'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-hd"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' width='36' height='36'%3E%3Cg fill='#f4ede0'%3E%3Cpath d='M16.882 24.75V12.377h-2.457v5.033H9.206v-5.035H6.75V24.75h2.456v-5.3h5.22v5.3zm2.284-12.373V24.75h4.528c3.747 0 5.556-2.283 5.556-6.218 0-3.907-1.78-6.155-5.554-6.155zm2.456 1.994h1.745c2.301 0 3.356 1.415 3.356 4.208 0 2.79-1.045 4.166-3.356 4.166h-1.745z'/%3E%3Cpath d='M29.666 7.154c.69 0 1.353.28 1.842.777a2.68 2.68 0 01.762 1.877v16.384a2.68 2.68 0 01-.763 1.877 2.58 2.58 0 01-1.841.777H6.334a2.58 2.58 0 01-1.841-.777 2.68 2.68 0 01-.763-1.877V9.808c0-.704.274-1.38.763-1.877a2.58 2.58 0 011.841-.777zM6.334 4.5a5.16 5.16 0 00-3.683 1.555 5.36 5.36 0 00-1.526 3.753v16.384c0 1.408.549 2.758 1.526 3.753A5.16 5.16 0 006.334 31.5h23.332a5.16 5.16 0 003.683-1.555 5.36 5.36 0 001.526-3.753V9.808a5.36 5.36 0 00-1.526-3.753A5.16 5.16 0 0029.666 4.5z'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' width='36' height='36'%3E%3Cg fill='#ffffff'%3E%3Cpath d='M16.882 24.75V12.377h-2.457v5.033H9.206v-5.035H6.75V24.75h2.456v-5.3h5.22v5.3zm2.284-12.373V24.75h4.528c3.747 0 5.556-2.283 5.556-6.218 0-3.907-1.78-6.155-5.554-6.155zm2.456 1.994h1.745c2.301 0 3.356 1.415 3.356 4.208 0 2.79-1.045 4.166-3.356 4.166h-1.745z'/%3E%3Cpath d='M29.666 7.154c.69 0 1.353.28 1.842.777a2.68 2.68 0 01.762 1.877v16.384a2.68 2.68 0 01-.763 1.877 2.58 2.58 0 01-1.841.777H6.334a2.58 2.58 0 01-1.841-.777 2.68 2.68 0 01-.763-1.877V9.808c0-.704.274-1.38.763-1.877a2.58 2.58 0 011.841-.777zM6.334 4.5a5.16 5.16 0 00-3.683 1.555 5.36 5.36 0 00-1.526 3.753v16.384c0 1.408.549 2.758 1.526 3.753A5.16 5.16 0 006.334 31.5h23.332a5.16 5.16 0 003.683-1.555 5.36 5.36 0 001.526-3.753V9.808a5.36 5.36 0 00-1.526-3.753A5.16 5.16 0 0029.666 4.5z'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-img-to-video"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cg fill='#f4ede0'%3E%3Cpath fill-rule='evenodd' d='M3.473 14.305a1 1 0 011.53-.849l4.68 2.926a1 1 0 010 1.696l-4.68 2.925-.127.068a1 1 0 01-1.393-.772l-.01-.144zm1.8 4.407 2.37-1.482-2.37-1.483z' clip-rule='evenodd'/%3E%3Cpath d='M15.985 6.365a1.655 1.655 0 110 3.31 1.655 1.655 0 010-3.31'/%3E%3Cpath fill-rule='evenodd' d='M16 3.1A4.9 4.9 0 0120.9 8v8a4.9 4.9 0 01-4.9 4.9h-3.058a.9.9 0 010-1.8H16a3.1 3.1 0 002.946-2.14l-4.953-4.212a.99.99 0 00-.914-.198l-.133.048-.82.366a2.79 2.79 0 01-3.306-.79l-.15-.202-1.198-1.784a.99.99 0 00-1.436-.227l-.087.076-.896.89a.9.9 0 01-.342.21.898.898 0 01-1.611-.55V8A4.9 4.9 0 018 3.1zM8 4.9A3.1 3.1 0 004.9 8v.563a2.793 2.793 0 014.066.622l1.198 1.783.053.072a.99.99 0 001.175.281l.82-.367.187-.075a2.79 2.79 0 012.761.498l3.94 3.351V8A3.1 3.1 0 0016 4.9z' clip-rule='evenodd'/%3E%3C/g%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cg fill='#ffffff'%3E%3Cpath fill-rule='evenodd' d='M3.473 14.305a1 1 0 011.53-.849l4.68 2.926a1 1 0 010 1.696l-4.68 2.925-.127.068a1 1 0 01-1.393-.772l-.01-.144zm1.8 4.407 2.37-1.482-2.37-1.483z' clip-rule='evenodd'/%3E%3Cpath d='M15.985 6.365a1.655 1.655 0 110 3.31 1.655 1.655 0 010-3.31'/%3E%3Cpath fill-rule='evenodd' d='M16 3.1A4.9 4.9 0 0120.9 8v8a4.9 4.9 0 01-4.9 4.9h-3.058a.9.9 0 010-1.8H16a3.1 3.1 0 002.946-2.14l-4.953-4.212a.99.99 0 00-.914-.198l-.133.048-.82.366a2.79 2.79 0 01-3.306-.79l-.15-.202-1.198-1.784a.99.99 0 00-1.436-.227l-.087.076-.896.89a.9.9 0 01-.342.21.898.898 0 01-1.611-.55V8A4.9 4.9 0 018 3.1zM8 4.9A3.1 3.1 0 004.9 8v.563a2.793 2.793 0 014.066.622l1.198 1.783.053.072a.99.99 0 001.175.281l.82-.367.187-.075a2.79 2.79 0 012.761.498l3.94 3.351V8A3.1 3.1 0 0016 4.9z' clip-rule='evenodd'/%3E%3C/g%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-reference-to-video"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#f4ede0' d='M4 14.1a.9.9 0 01.9.9v3A1.1 1.1 0 006 19.1h3a.901.901 0 010 1.8H6A2.9 2.9 0 013.1 18v-3a.9.9 0 01.9-.9m16 0a.9.9 0 01.9.9v3a2.9 2.9 0 01-2.9 2.9h-3a.901.901 0 010-1.8h3a1.1 1.1 0 001.1-1.1v-3a.9.9 0 01.9-.9M10 9.964a1 1 0 011.588-.809l2.8 2.036a1 1 0 010 1.618l-2.8 2.036A1 1 0 0110 14.036zM9 3.1a.901.901 0 010 1.8H6A1.1 1.1 0 004.9 6v3a.901.901 0 01-1.8 0V6A2.9 2.9 0 016 3.1zm9 0A2.9 2.9 0 0120.9 6v3a.901.901 0 01-1.8 0V6A1.1 1.1 0 0018 4.9h-3a.901.901 0 010-1.8z'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#ffffff' d='M4 14.1a.9.9 0 01.9.9v3A1.1 1.1 0 006 19.1h3a.901.901 0 010 1.8H6A2.9 2.9 0 013.1 18v-3a.9.9 0 01.9-.9m16 0a.9.9 0 01.9.9v3a2.9 2.9 0 01-2.9 2.9h-3a.901.901 0 010-1.8h3a1.1 1.1 0 001.1-1.1v-3a.9.9 0 01.9-.9M10 9.964a1 1 0 011.588-.809l2.8 2.036a1 1 0 010 1.618l-2.8 2.036A1 1 0 0110 14.036zM9 3.1a.901.901 0 010 1.8H6A1.1 1.1 0 004.9 6v3a.901.901 0 01-1.8 0V6A2.9 2.9 0 016 3.1zm9 0A2.9 2.9 0 0120.9 6v3a.901.901 0 01-1.8 0V6A1.1 1.1 0 0018 4.9h-3a.901.901 0 010-1.8z'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-sound"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#f4ede0' fill-rule='evenodd' d='M13 3.1a.9.9 0 01.9.9 5.1 5.1 0 004.837 5.094L19 9.1l.092.004a.9.9 0 010 1.792L19 10.9l-.355-.01A6.88 6.88 0 0113.9 8.647V16a4.9 4.9 0 11-1.8-3.796V4a.9.9 0 01.9-.9m-4 9.8a3.1 3.1 0 100 6.2 3.1 3.1 0 000-6.2' clip-rule='evenodd'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#ffffff' fill-rule='evenodd' d='M13 3.1a.9.9 0 01.9.9 5.1 5.1 0 004.837 5.094L19 9.1l.092.004a.9.9 0 010 1.792L19 10.9l-.355-.01A6.88 6.88 0 0113.9 8.647V16a4.9 4.9 0 11-1.8-3.796V4a.9.9 0 01.9-.9m-4 9.8a3.1 3.1 0 100 6.2 3.1 3.1 0 000-6.2' clip-rule='evenodd'/%3E%3C/svg%3E")
 }
 :where(html.mc-light) .model-svg[data-model-icon="pol-voice-clone"] {
-    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#f4ede0' d='M16.914 13.23a.9.9 0 01.9.901v6.722a.901.901 0 01-1.8 0V14.13a.9.9 0 01.9-.9m-3.381 1.128a.9.9 0 01.9.9v3.904a.901.901 0 01-1.8 0v-3.904a.9.9 0 01.9-.9m6.762 0a.9.9 0 01.9.9v3.904a.9.9 0 01-1.8 0v-3.904a.9.9 0 01.9-.9M12.712 2.172a1.86 1.86 0 012.286 1.81v6.731h-1.8V3.982a.06.06 0 00-.073-.058L4.65 5.921a.06.06 0 00-.045.058v12.09c0 .036.034.064.07.057l4.504-.81a.9.9 0 11.319 1.771l-4.504.81a1.86 1.86 0 01-2.19-1.828V5.979a1.86 1.86 0 011.434-1.81zm6.23 1.816a1.86 1.86 0 012.199 1.829v5.105h-1.8V5.817a.06.06 0 00-.07-.059c-1.066.198-2.27.421-2.37.438a.9.9 0 01-.296-1.777l.018-.003.05-.008.169-.032a559 559 0 002.1-.388'/%3E%3C/svg%3E")
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' width='24' height='24'%3E%3Cpath fill='#ffffff' d='M16.914 13.23a.9.9 0 01.9.901v6.722a.901.901 0 01-1.8 0V14.13a.9.9 0 01.9-.9m-3.381 1.128a.9.9 0 01.9.9v3.904a.901.901 0 01-1.8 0v-3.904a.9.9 0 01.9-.9m6.762 0a.9.9 0 01.9.9v3.904a.9.9 0 01-1.8 0v-3.904a.9.9 0 01.9-.9M12.712 2.172a1.86 1.86 0 012.286 1.81v6.731h-1.8V3.982a.06.06 0 00-.073-.058L4.65 5.921a.06.06 0 00-.045.058v12.09c0 .036.034.064.07.057l4.504-.81a.9.9 0 11.319 1.771l-4.504.81a1.86 1.86 0 01-2.19-1.828V5.979a1.86 1.86 0 011.434-1.81zm6.23 1.816a1.86 1.86 0 012.199 1.829v5.105h-1.8V5.817a.06.06 0 00-.07-.059c-1.066.198-2.27.421-2.37.438a.9.9 0 01-.296-1.777l.018-.003.05-.008.169-.032a559 559 0 002.1-.388'/%3E%3C/svg%3E")
 }
 /*  ---- from director.css ----  */
 :where(html.mc-light) .dr-editor, :where(html.mc-light) .dr-dialog {
-    --dr-bg: #f4ede0;
-    --dr-panel: #ece4d5;
+    --dr-bg: #ffffff;
+    --dr-panel: #f8f8f7;
     --dr-border: rgba(22, 9, 3, 0.12);
     --dr-dim: #160903;
     --dr-orange: #ff5b1f;
     color: #160903
 }
 :where(html.mc-light) .dr-editor button:disabled, :where(html.mc-light) .dr-dialog button:disabled {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .dr-editor button:focus-visible, :where(html.mc-light) .dr-dialog button:focus-visible {
     outline: 2px solid #ff5b1f
 }
 :where(html.mc-light) .dr-top {
-    background: #f4ede0;
+    background: #ffffff;
     border-bottom: 1px solid rgba(22, 9, 3, 0.109)
 }
 :where(html.mc-light) .dr-top-main > small {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-divider {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .dr-top button:hover, :where(html.mc-light) .dr-timeline button:not(:disabled):hover, :where(html.mc-light) .dr-drawer button:not(:disabled):hover {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .dr-top button[data-dr=leave] {
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) .dr-top .dr-outline {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-dialog .dr-outline {
     border: 1px solid rgba(22, 9, 3, 0.12)
@@ -844,43 +844,43 @@
     background: #ff5b1f
 }
 :where(html.mc-light) .dr-rail {
-    background: #ece4d5;
+    background: #f8f8f7;
     border-right: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .dr-rail > button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-rail > button:hover {
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) .dr-drawer {
     border-right: 1px solid rgba(22, 9, 3, 0.12);
-    background: #ece4d5
+    background: #f8f8f7
 }
 :where(html.mc-light) .dr-drawer-header {
     border-bottom: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .dr-drawer-header button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-drawer-header button[aria-pressed=true] {
-    background: #e6ddcd;
+    background: #f2f1ef;
     color: #160903
 }
 :where(html.mc-light) .dr-assets {
-    scrollbar-color: #fbf7ef transparent
+    scrollbar-color: #ffffff transparent
 }
 :where(html.mc-light) .dr-assets .dr-add-asset {
     border: 1px dashed rgba(22, 9, 3, 0.12);
-    background: #fbf7ef;
-    color: #4a3a2f
+    background: #ffffff;
+    color: #403a36
 }
 :where(html.mc-light) .dr-assets .dr-add-asset:disabled {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .dr-asset-placeholder {
-    background: #fbf7ef;
-    color: #4a3a2f
+    background: #ffffff;
+    color: #403a36
 }
 :where(html.mc-light) .dr-media-badge {
     background: rgba(22, 9, 3, 0.344);
@@ -891,52 +891,52 @@
     background: rgba(22, 9, 3, 0.046)
 }
 :where(html.mc-light) .dr-text-list .dr-text-style {
-    background: #fbf7ef;
+    background: #ffffff;
     color: #160903
 }
 :where(html.mc-light) .dr-text-list .dr-text-style small {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .dr-stage {
-    background: #f4ede0
+    background: #ffffff
 }
 :where(html.mc-light) .dr-resource {
-    background: #f4ede0
+    background: #ffffff
 }
 :where(html.mc-light) .dr-resource header, :where(html.mc-light) .dr-resource footer {
-    color: #4a3a2f;
+    color: #403a36;
     border-bottom: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .dr-resource footer {
     border-top: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .dr-resource footer button:not(:disabled):hover {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .dr-stage-caption {
     color: #160903;
     text-shadow: 0 1px 4px rgba(22, 9, 3, 0.18), 0 1px 7px rgba(22, 9, 3, 0.18)
 }
 :where(html.mc-light) .dr-resize {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .dr-timeline {
-    background: #ece4d5
+    background: #f8f8f7
 }
 :where(html.mc-light) .dr-timeline-bar {
     border-bottom: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .dr-timeline-bar button, :where(html.mc-light) .dr-track-labels button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-timeline-bar button:disabled, :where(html.mc-light) .dr-track-labels button:disabled {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .dr-play-controls button[data-dr=play] {
     color: #160903
 }
 :where(html.mc-light) .dr-time {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-time b {
     color: #160903
@@ -945,32 +945,32 @@
     accent-color: #160903
 }
 :where(html.mc-light) .dr-track-labels {
-    background: #ece4d5;
+    background: #f8f8f7;
     box-shadow: 1px 0 rgba(22, 9, 3, 0.18)
 }
 :where(html.mc-light) .dr-track-labels > div {
     border-bottom: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .dr-track-labels > div > span {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-timeline-scroll {
-    scrollbar-color: #fbf7ef #fbf7ef
+    scrollbar-color: #ffffff #ffffff
 }
 :where(html.mc-light) .dr-ruler {
-    color: #7a6e5d;
+    color: #75706a;
     border-bottom: 1px solid rgba(22, 9, 3, 0.12);
-    background: repeating-linear-gradient(90deg, transparent 0 calc(2% - 1px), #dbd1c0 calc(2% - 1px) 2%) bottom / 100% 5px no-repeat
+    background: repeating-linear-gradient(90deg, transparent 0 calc(2% - 1px), #e8e7e4 calc(2% - 1px) 2%) bottom / 100% 5px no-repeat
 }
 :where(html.mc-light) .dr-ruler > span::after {
-    background: #dbd1c0
+    background: #e8e7e4
 }
 :where(html.mc-light) .dr-caption-track, :where(html.mc-light) .dr-video-track {
     border-bottom: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .dr-timeline .dr-clip {
     border: 1px solid rgba(22, 9, 3, 0.12);
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) .dr-timeline .dr-shot {
     border: 1px dashed rgba(22, 9, 3, 0.12)
@@ -980,41 +980,41 @@
 }
 :where(html.mc-light) .dr-playhead span {
     background: #160903;
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .dr-float {
-    background: #fbf7ef;
+    background: #ffffff;
     border: 1px solid rgba(22, 9, 3, 0.12);
     box-shadow: 0 12px 25px rgba(22, 9, 3, 0.22)
 }
 :where(html.mc-light) .dr-float > span {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-float > button, :where(html.mc-light) .dr-drawer .dr-float button {
     color: #160903
 }
 :where(html.mc-light) .dr-float > button[aria-pressed=true], :where(html.mc-light) .dr-drawer .dr-float button[aria-pressed=true] {
     color: #160903;
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .dr-dialog {
-    background: #ece4d5;
+    background: #f8f8f7;
     border: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .dr-dialog::backdrop {
     background: rgba(22, 9, 3, 0.45)
 }
 :where(html.mc-light) .dr-dialog > header button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-dialog > header button:hover {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .dr-demo-media {
-    background: #f4ede0
+    background: #ffffff
 }
 :where(html.mc-light) .dr-dialog .dr-neutral {
-    color: #fbf7ef;
+    color: #ffffff;
     background: #160903
 }
 :where(html.mc-light) .dr-dialog .dr-neutral:hover {
@@ -1025,16 +1025,16 @@
     color: #160903
 }
 :where(html.mc-light) .dr-shortcut-list kbd {
-    background: #e6ddcd;
+    background: #f2f1ef;
     border: 1px solid rgba(22, 9, 3, 0.12);
     color: #160903
 }
 :where(html.mc-light) .dr-form label {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-form input {
     border: 1px solid rgba(22, 9, 3, 0.12);
-    background: #e6ddcd;
+    background: #f2f1ef;
     color: #160903
 }
 :where(html.mc-light) .director-projects .dr-examples-title {
@@ -1060,7 +1060,7 @@
     background: rgba(22, 9, 3, 0.071)
 }
 :where(html.mc-light) .dr-project-open {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .dr-project-open > span {
     background: linear-gradient(transparent,rgba(22, 9, 3, 0.44));
@@ -1068,25 +1068,25 @@
 }
 /*  ---- from showcases.css ----  */
 :where(html.mc-light) .ps-page {
-    --ps-bg: #ece4d5;
-    --ps-panel: #fbf7ef;
-    --ps-control: #e6ddcd;
+    --ps-bg: #f8f8f7;
+    --ps-panel: #ffffff;
+    --ps-control: #f2f1ef;
     --ps-border: rgba(22, 9, 3, 0.12);
     --ps-text: #160903;
-    --ps-muted: #4a3a2f;
+    --ps-muted: #403a36;
     --ps-accent: #ff5b1f
 }
 :where(html.mc-light) .ps-logo {
     color: #160903
 }
 :where(html.mc-light) .ps-account button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ps-account .ps-upgrade svg {
     color: #d6440e
 }
 :where(html.mc-light) .ps-account b {
-    background: #dbd1c0;
+    background: #e8e7e4;
     color: #160903
 }
 :where(html.mc-light) .ps-account b i {
@@ -1111,7 +1111,7 @@
     outline: 2px solid #ff5b1f
 }
 :where(html.mc-light) .ps-menu summary:hover {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .ps-model-symbol {
     color: #d6440e
@@ -1123,54 +1123,54 @@
     color: #d6440e
 }
 :where(html.mc-light) .ps-options {
-    background: #e6ddcd;
+    background: #f2f1ef;
     border: 1px solid rgba(22, 9, 3, 0.092);
     box-shadow: 0 7px 24px rgba(22, 9, 3, 0.187)
 }
 :where(html.mc-light) .ps-options p {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ps-options button:hover, :where(html.mc-light) .ps-options button[aria-checked="true"] {
-    background: #dbd1c0
+    background: #e8e7e4
 }
 :where(html.mc-light) .ps-uploader {
     border: 1px dashed rgba(22, 9, 3, 0.12);
     color: #160903
 }
 :where(html.mc-light) .ps-uploader:hover {
-    background: #e6ddcd;
+    background: #f2f1ef;
     border-color: rgba(22, 9, 3, 0.2)
 }
 :where(html.mc-light) .ps-attachments button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ps-prompt:has(textarea) header, :where(html.mc-light) .ps-mode header {
     border-bottom: 1px solid rgba(22, 9, 3, 0.035)
 }
 :where(html.mc-light) .ps-prompt header small {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .ps-prompt textarea {
     color: #160903
 }
 :where(html.mc-light) .ps-prompt textarea::placeholder {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .ps-prompt footer {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ps-switch {
-    background: #dbd1c0
+    background: #e8e7e4
 }
 :where(html.mc-light) .ps-switch span {
     background: #160903
 }
 :where(html.mc-light) .ps-mode button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ps-mode button[aria-selected="true"] {
     color: #160903;
-    background: #dbd1c0
+    background: #e8e7e4
 }
 :where(html.mc-light) .ps-advanced-toggle {
     color: #160903
@@ -1179,14 +1179,14 @@
     border-top: 1px solid rgba(22, 9, 3, 0.035)
 }
 :where(html.mc-light) .ps-claude summary {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ps-claude summary svg:first-child {
     color: #d6440e
 }
 :where(html.mc-light) .ps-create {
     background: linear-gradient(0deg,rgba(255, 91, 31, 0.12),rgba(255, 91, 31, 0.12));
-    color: #fbf7ef;
+    color: #ffffff;
     box-shadow: inset 0 -4px rgba(255, 91, 31, 0.3)
 }
 :where(html.mc-light) .ps-categories button[aria-pressed="true"] {
@@ -1197,13 +1197,13 @@
     scrollbar-color: rgba(22, 9, 3, 0.078) transparent
 }
 :where(html.mc-light) .ps-card {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .ps-card-caption {
     background: linear-gradient(transparent,rgba(22, 9, 3, 0.44))
 }
 :where(html.mc-light) .ps-small-create {
-    color: #fbf7ef;
+    color: #ffffff;
     background: #ff5b1f
 }
 :where(html.mc-light) .ps-news span {
@@ -1211,17 +1211,17 @@
     text-shadow: 0 1px 8px rgba(22, 9, 3, 0.18)
 }
 :where(html.mc-light) .ps-preview {
-    background: #fbf7ef;
+    background: #ffffff;
     color: #160903
 }
 :where(html.mc-light) .ps-preview::backdrop {
-    background: #ece4d5
+    background: #f8f8f7
 }
 :where(html.mc-light) .ps-preview-close {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .ps-preview-close:hover {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .ps-preview-play {
     background: rgba(22, 9, 3, 0.442);
@@ -1231,19 +1231,19 @@
     border-left: 1px solid rgba(22, 9, 3, 0.056)
 }
 :where(html.mc-light) .ps-preview-detail h3 {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ps-reference-tile {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .ps-preview-detail dl {
     border-top: 1px solid rgba(22, 9, 3, 0.085)
 }
 :where(html.mc-light) .ps-preview-detail dt {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ps-toast {
-    background: #e6ddcd;
+    background: #f2f1ef;
     border: 1px solid rgba(22, 9, 3, 0.113);
     color: #160903
 }
@@ -1254,38 +1254,38 @@
 }
 :where(html.mc-light) .ad-heading > button {
     border: 1px solid rgba(22, 9, 3, 0.131);
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .ad-search {
     border: 1px solid rgba(255, 91, 31, 0.6);
     border-top-color: rgba(255, 91, 31, 0.729);
-    background: #fbf7ef;
+    background: #ffffff;
     box-shadow: 0 -3px 25px rgba(255, 91, 31, 0.239)
 }
 :where(html.mc-light) .ad-search > input::placeholder {
-    color: #7a6e5d
+    color: #75706a
 }
 :where(html.mc-light) .ad-search > [data-ad=filters] {
     color: #160903;
     border-left: 1px solid rgba(22, 9, 3, 0.12)
 }
 :where(html.mc-light) .ad-search-submit {
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .ad-filters {
     border: 1px solid rgba(22, 9, 3, 0.208);
     color: #160903;
-    background: #e6ddcd;
+    background: #f2f1ef;
     box-shadow: 0 15px 60px rgba(22, 9, 3, 0.22)
 }
 :where(html.mc-light) .ad-filter-content legend, :where(html.mc-light) .ad-select > span, :where(html.mc-light) .ad-select-block > span {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ad-options {
     background: rgba(22, 9, 3, 0.046)
 }
 :where(html.mc-light) .ad-options button {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ad-options button[aria-pressed=true] {
     background: rgba(22, 9, 3, 0.102);
@@ -1296,7 +1296,7 @@
 }
 :where(html.mc-light) .ad-select select {
     border: 1px solid rgba(22, 9, 3, 0.113);
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .ad-view-chips button, :where(html.mc-light) .ad-toggles button {
     border: 1px solid rgba(22, 9, 3, 0.131)
@@ -1305,14 +1305,14 @@
     border-top: 1px solid rgba(22, 9, 3, 0.074)
 }
 :where(html.mc-light) .ad-filters footer [data-ad=save] {
-    color: #fbf7ef
+    color: #ffffff
 }
 :where(html.mc-light) .ad-toolbar > button {
     background: rgba(22, 9, 3, 0.064);
     color: #160903
 }
 :where(html.mc-light) .ad-sort-menu {
-    background: #e6ddcd;
+    background: #f2f1ef;
     border: 1px solid rgba(22, 9, 3, 0.131);
     box-shadow: 0 15px 30px rgba(22, 9, 3, 0.22)
 }
@@ -1323,18 +1323,18 @@
     background: rgba(22, 9, 3, 0.092)
 }
 :where(html.mc-light) .ad-card {
-    background: #fbf7ef;
+    background: #ffffff;
     border: 1px solid rgba(22, 9, 3, 0.067)
 }
 :where(html.mc-light) .ad-thumbnail {
-    background: #e6ddcd
+    background: #f2f1ef
 }
 :where(html.mc-light) .ad-thumbnail > span, :where(html.mc-light) .ad-thumbnail > button, :where(html.mc-light) .ad-media-tools > button {
     background: rgba(22, 9, 3, 0.266);
     color: #160903
 }
 :where(html.mc-light) .ad-metrics span {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ad-metrics b {
     color: #160903
@@ -1343,17 +1343,17 @@
     background: rgba(22, 9, 3, 0.067)
 }
 :where(html.mc-light) .ad-card-caption small {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ad-empty {
-    color: #4a3a2f
+    color: #403a36
 }
 :where(html.mc-light) .ad-detail {
-    background: #fbf7ef
+    background: #ffffff
 }
 :where(html.mc-light) .ad-detail-content video, :where(html.mc-light) .ad-detail-content img {
-    background: #f4ede0
+    background: #ffffff
 }
 :where(html.mc-light) .ad-detail-content p {
-    color: #4a3a2f
+    color: #403a36
 }

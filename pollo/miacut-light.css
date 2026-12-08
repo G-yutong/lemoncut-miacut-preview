@@ -1,22 +1,22 @@
-/* Mia Cut LIGHT theme for the Pollo replica (2026-12-08). Agent-derived — the Mia Cut system ships dark only.
+/* Mia Cut LIGHT (white) theme for the Pollo replica (2026-12-08; white per user, was cream). Agent-derived — the Mia Cut system ships dark only.
    Rules kept: one orange signal, ink type on cream paper, League Gothic / Fraunces italic / Martian Mono, grain.
    Applies only under html.mc-light; loaded last. The black campaign strip stays as a letterbox. */
 html.mc-light {
   color-scheme: light;
-  --mc-ground: #F4EDE0; --mc-panel: #ECE4D5; --mc-card: #FBF7EF; --mc-raise: #E6DDCD; --mc-press: #DBD1C0;
-  --mc-cream: #160903; --mc-cream-2: #4A3A2F; --mc-taupe: #7A6E5D; --mc-faint: #968A78; --mc-ink: #160903;
+  --mc-ground: #FFFFFF; --mc-panel: #F8F8F7; --mc-card: #FFFFFF; --mc-raise: #F2F1EF; --mc-press: #E8E7E4;
+  --mc-cream: #160903; --mc-cream-2: #403A36; --mc-taupe: #75706A; --mc-faint: #96928C; --mc-ink: #160903;
   --mc-line: rgba(22,9,3,.12); --mc-line-2: rgba(22,9,3,.26);
   --mc-glow: 0 14px 30px -14px rgba(255,91,31,.6);
   --mc-sh: 0 24px 50px -28px rgba(22,9,3,.35);
-  --mc-paper: #FFFCF6;
-  --bg: #F4EDE0;
+  --mc-paper: #FFFFFF;
+  --bg: #FFFFFF;
 }
 html.mc-light, html.mc-light body { background: var(--mc-ground); color: var(--mc-ink); }
 
 /* Ground: warm top light, soft paper vignette, darker grain (multiply) */
-html.mc-light body { background: radial-gradient(90% 55% at 50% -10%, rgba(255,91,31,.06), transparent 60%), var(--mc-ground) fixed; }
-html.mc-light body::before { background: radial-gradient(130% 110% at 50% 45%, transparent 60%, rgba(120,84,48,.16)); }
-html.mc-light body::after { opacity: .14; mix-blend-mode: multiply; filter: invert(1); }
+html.mc-light body { background: radial-gradient(90% 55% at 50% -10%, rgba(255,91,31,.035), transparent 60%), var(--mc-ground) fixed; }
+html.mc-light body::before { background: none; }
+html.mc-light body::after { opacity: .06; mix-blend-mode: multiply; filter: invert(1); }
 
 /* Brand mark on paper: ink word */
 html.mc-light .wordmark svg path[fill="#0B1015"], html.mc-light .compact-logo svg path[fill="#0B1015"] { fill: var(--mc-ink); }
@@ -41,14 +41,14 @@ html.mc-light .pricing-buy:hover { background: #2A1D15; }
 html.mc-light .pricing-featured .pricing-buy { background: var(--mc-orange); color: var(--mc-ink); }
 html.mc-light #notice { background: var(--mc-ink); color: var(--mc-paper); }
 
-/* The paper sheet: on cream ground it is a brighter sheet with an ink hairline */
+/* The composer sheet: white on white, set apart by an ink hairline and a soft shadow */
 html.mc-light .composer, html.mc-light .composer-frame { background: var(--mc-paper) !important; color: var(--mc-ink); }
 html.mc-light .composer { box-shadow: 0 0 0 1px rgba(22,9,3,.28), 0 30px 60px -34px rgba(22,9,3,.45), 0 0 50px -14px rgba(255,91,31,.22); }
 html.mc-light .composer:focus-within { box-shadow: 0 0 0 2px var(--mc-orange), 0 30px 60px -34px rgba(22,9,3,.45); }
 html.mc-light .composer .send:disabled { background: rgba(22,9,3,.1); color: rgba(22,9,3,.42); }
 html.mc-light dialog#dialog, html.mc-light .dr-dialog { background: var(--mc-paper); color: var(--mc-ink); box-shadow: 0 0 0 1px rgba(22,9,3,.22), var(--mc-sh); }
 html.mc-light dialog#dialog::backdrop { background: rgba(22,9,3,.35); }
-html.mc-light #popover:has(.model-picker), html.mc-light #popover:has(.model-mode-picker), html.mc-light #popover:has(.model-config) { background: rgba(251,247,239,.94); }
+html.mc-light #popover:has(.model-picker), html.mc-light #popover:has(.model-mode-picker), html.mc-light #popover:has(.model-config) { background: rgba(255,255,255,.96); }
 html.mc-light .menu-search, html.mc-light .field input, html.mc-light .field textarea, html.mc-light .field select, html.mc-light .template-search, html.mc-light .gallery-toolbar input, html.mc-light .library-tools input { background: var(--mc-paper); }
 
 /* Cards: paper cards on cream; cinematic blocks (director hero, promo) stay dark like a screen */
@@ -61,3 +61,6 @@ html.mc-light .director-card:first-child small { color: #B4AA98; }
 html.mc-light .skill-card .hover-copy, html.mc-light .skill-card .hover-copy * { color: #F4EDE0; }
 html.mc-light .feature-card h3, html.mc-light .feature-card strong { color: var(--mc-ink); }
 html.mc-light .feature-card p, html.mc-light .feature-card small { color: var(--mc-taupe); }
+
+/* White: the home glow is only a faint warm breath at the top */
+html.mc-light #main.home { background: radial-gradient(ellipse 64% 520px at 50% 160px, rgba(255,91,31,.045) 0%, transparent 80%), radial-gradient(circle, rgba(22,9,3,.12) .52px, transparent .7px) 0 0 / 8px 8px !important; }
